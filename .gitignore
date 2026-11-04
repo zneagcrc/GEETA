@@ -1,0 +1,4 @@
+# Workbooks are attached to GitHub Releases, not committed.
+*.xlsx
+*.xlsm
+~$*

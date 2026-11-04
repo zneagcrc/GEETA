@@ -1,0 +1,303 @@
+{
+    "schemaVersion":  1,
+    "release":  "VEERG_0.0.0.3",
+    "released":  "2026-11-04",
+    "supersedes":  "VEERG_0.0.0.2",
+    "notes":  "",
+    "releaseUrl":  "https://github.com/zneagcrc/GEETA/releases/tag/VEERG_0.0.0.3",
+    "counts":  {
+                   "modules":  22,
+                   "enterprises":  8,
+                   "dataFiles":  19
+               },
+    "workbooks":  [
+                      {
+                          "kind":  "module",
+                          "name":  "10_SolidWaste",
+                          "file":  "Modules/10_SolidWaste_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "dcaf0f2415e371a1184bcebd9c08bde93693aecac696ff0d5693947b145ea65c",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "11_Wastewater",
+                          "file":  "Modules/11_Wastewater_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "28bae9c9b1697127d26d9a13fa126ddb7b70e81c6d3bfed562a7b09cf3f81cc6",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "12_SupplementaryCO2",
+                          "file":  "Modules/12_SupplementaryCO2_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "2b9ab764a33afc6971f5d43972c2df6de885f3b46d5acdbda8b7f4e8ce0fba26",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "13_Scope3",
+                          "file":  "Modules/13_Scope3_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "afaaf14311f2395fedf9dd8b956c4a6abe2347ad1102efe93d9c0a631f230eb6",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "14_Electricity_Scope2",
+                          "file":  "Modules/14_Electricity_Scope2_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "ad710e71398b753a01d68892f18ec370bbf4dce4b6f7a2ce5486d479e8a7cf10",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_1_Enteric_Feedlot",
+                          "file":  "Modules/3_1_Enteric_Feedlot_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "c51798ee7f146c6ee640cfec4f3b328bab7d0f2de60fa271e3dc2ebd5e120892",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_2_Enteric_BeefPasture",
+                          "file":  "Modules/3_2_Enteric_BeefPasture_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "5c051fd9c8809ae2ce1a0f5167bc9d86699de098364a755b1ef27cd5f61ab38e",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_3_Enteric_Dairy",
+                          "file":  "Modules/3_3_Enteric_Dairy_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "76a7c2edf6231519acbde0449b70357638bc583d8e0e4463f969143af6d77695",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_4_Enteric_Sheep",
+                          "file":  "Modules/3_4_Enteric_Sheep_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "48fb242b651a205f4a077caf0241c253d7d9fb66933a8e0ab111c5dbecbca54d",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_5_Enteric_Pigs",
+                          "file":  "Modules/3_5_Enteric_Pigs_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "ef4755193f3d6b6ca4c19e65bae559ab70a0685e96cc9820e32b44b8753b7111",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_1_ManureManagement_Feedlot",
+                          "file":  "Modules/4_1_ManureManagement_Feedlot_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "a0904be6e299c34c9a60a56d2fa7d08dbf98a53885402125a648dbc49e7be2da",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_2_ManureManagement_BeefPasture",
+                          "file":  "Modules/4_2_ManureManagement_BeefPasture_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "2100796f7fcfe595913b29827cc59fc51788077b1e21aabecc9b0578532e77ee",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_3_ManureManagement_Dairy",
+                          "file":  "Modules/4_3_ManureManagement_Dairy_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "823f498acac27b2d3e7d341488fb720a08adc61870f9f23b6b7f4cd4d5cea188",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_4_ManureManagement_Sheep",
+                          "file":  "Modules/4_4_ManureManagement_Sheep_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "7dff200ef40671808230f283fbfe0513e129b1142b4951c0fa54e0f85c32bce4",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_5_ManureManagement_Pigs",
+                          "file":  "Modules/4_5_ManureManagement_Pigs_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "251b85fe6b58a7a6180e99290e602de548150507097e846fc94facdb2f6626b5",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_6_ManureManagement_Poultry",
+                          "file":  "Modules/4_6_ManureManagement_Poultry_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "0345910ebfee322298bcc75b60694bb41d84d10c0fc6dfe82bc0cd42ed8265e7",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "5_Fertiliser",
+                          "file":  "Modules/5_Fertiliser_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "4fb597275f9eace6e1e34181fde033927b08648b8f1db27346dcb7fceca1b6ce",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "6_AgriculturalResidue",
+                          "file":  "Modules/6_AgriculturalResidue_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "91cc8326f9e8a926390a77856ce55e59f8bdec9bae77b6eafce7f5da1a5c354c",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "7_RiceCultivation",
+                          "file":  "Modules/7_RiceCultivation_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "e2b7f887a71028a72c1e27b5b3f3546b1ad9f4a37d6a4a7d21fe2ce18a7e39c1",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "8_Fuel",
+                          "file":  "Modules/8_Fuel_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "7c31d47ea81c398ac5ce9eae879dc7fe7abcb882f0e1ae16b7ac440895aaae13",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "9_Refrigerants",
+                          "file":  "Modules/9_Refrigerants_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "cdd78b0a73bfe38cc06485423b08b18be89a2ec811aee220918ac47d84e85c11",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "Common",
+                          "file":  "Modules/Common_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "6539d0d1176e474b7a5b4677401c972ea6bfa1263770fc069d407ca1663aa14c",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_CroppingCotton",
+                          "file":  "Enterprises/Enterprise_CroppingCotton_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "bd19126129378ce633e3c96fde9963a1336e8c1deaf5d8946f886edd5066c0e6",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_CroppingGrains",
+                          "file":  "Enterprises/Enterprise_CroppingGrains_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "9628b75ac60293a7d2a1c85629b7049f95445dc4f0fee46bd29fe414448b6a62",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Dairy",
+                          "file":  "Enterprises/Enterprise_Dairy_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "94c8cf8343bdb17551cce33ead4c3216fb52fab4a3b3de8a1755bd9f0cf57e4e",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Feedlot",
+                          "file":  "Enterprises/Enterprise_Feedlot_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "0f81e6adbfd6ed273892de3c3e3de61fdff03675efe1f1a7c8d2ff21047e79fd",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_PastureBeef",
+                          "file":  "Enterprises/Enterprise_PastureBeef_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "c4df7175eee89ce66de1a22dcdc008b2928c65e56327ddebdb003410eb256014",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Pigs",
+                          "file":  "Enterprises/Enterprise_Pigs_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "f960749f9b9f8672096b90dc7ed55e175ca064a81dfe500c6588b63330d2fbff",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Poultry",
+                          "file":  "Enterprises/Enterprise_Poultry_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "a0a834bbe6f8a5242b60aab883b3d8ba2d435ecc5416ada7d671d0c01c1998a0",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Sheep",
+                          "file":  "Enterprises/Enterprise_Sheep_VEERG_0.0.0.3.xlsx",
+                          "sha256":  "235fac9c95bcab88efcd9c453273d48d36448f622d1dee8e53df1bd042196654",
+                          "notes":  ""
+                      }
+                  ],
+    "dataFiles":  [
+                      {
+                          "file":  "generated-sourcedata/AgResidue_SourceData.sourcedata.json",
+                          "sha256":  "1414d790b489eeecd80ae1b56be7694bdafebb111f40318ea3382a087375c0c5"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Common_SourceData.sourcedata.json",
+                          "sha256":  "6ddee5b2e442a280d5109c314e4f62edde9ae3574da9fb6eaf2fedb87866338c"
+                      },
+                      {
+                          "file":  "generated-sourcedata/CommonCropping_SourceData.sourcedata.json",
+                          "sha256":  "8304bcf15a6c776b3f3f4c5b09fa019539127ab69822b69b3d2998c26b4e67f4"
+                      },
+                      {
+                          "file":  "generated-sourcedata/CommonLivestock_SourceData.sourcedata.json",
+                          "sha256":  "7e6dd62be87fc7b86d8c5753ce87563f464509b1cade46a21a3f9c7db46cdeba"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Electricity_SourceData.sourcedata.json",
+                          "sha256":  "491157e7ddc4fd022cd512c8ab5abad5478d2a678db77cfde1627b1801ed9564"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Fertiliser_SourceData.sourcedata.json",
+                          "sha256":  "d8ac79476a3451065868480588e0ecc0b976dbc4994a2d8fda1aaacf3fc01cad"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Fuel_SourceData.sourcedata.json",
+                          "sha256":  "db3b121cd1f22747ee240016c4f53624cc01747edabd6664cd9e6d26f1463343"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Refrigerants_SourceData.sourcedata.json",
+                          "sha256":  "e9693f47e475beace3f8094865635b8e9d4f50779c61751b4a7cf9076eaa1de9"
+                      },
+                      {
+                          "file":  "generated-sourcedata/RiceCultivation_SourceData.sourcedata.json",
+                          "sha256":  "e72fa03e724933e0be980d9becfdff56db7d8d30bc7f34c60654d11cff023e3e"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Scope3_SourceData.sourcedata.json",
+                          "sha256":  "d3a9a0cb95b5ee525c56c21b7d4e0ce67e2c48ab2b485ecc1df292117088f114"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Dairy.sourcedata.json",
+                          "sha256":  "683aef8ec5549155d15fc2986f0769a297e68c2fdcb32d304abd933b9843bcf9"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Feedlot.sourcedata.json",
+                          "sha256":  "ff5522359025f4619f06d3ba560f4a39b6c312a201fb341ad95a57fa71603d23"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_OtherLivestock.sourcedata.json",
+                          "sha256":  "3435c04f3036d7738494fdd03b556110a1df1aed2e3492086f49ff45200a51b1"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_PastureBeef.sourcedata.json",
+                          "sha256":  "7657eaa73fea7bdeb1928cfc114ab64a481989543ab7b199d49702184ffc6cc2"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Pigs.sourcedata.json",
+                          "sha256":  "ceb36ddf35026ac5879962dcd657dfa221d7d134488c1880f6aca775e480fe45"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Poultry.sourcedata.json",
+                          "sha256":  "659273bc2a787f49a2919a292fe3b932c439dddc5cdffaaa422c72b60a479bab"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Sheep.sourcedata.json",
+                          "sha256":  "008063b1a75b79e21a9c44009781702b7d660c7962acb6e1100ac4d3c77b6c76"
+                      },
+                      {
+                          "file":  "generated-sourcedata/WasteSolid_SourceData.sourcedata.json",
+                          "sha256":  "32e4d078590cf21517537d0f62f4f41a5b170bf6dd6d9123e372961a5239b8c8"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Wastewater_SourceData.sourcedata.json",
+                          "sha256":  "62fe2004107f1d24f8d071b1ef0e3af230b06b47e84abeabd956eaf2020f39fd"
+                      }
+                  ]
+}

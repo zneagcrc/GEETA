@@ -1,0 +1,254 @@
+{
+    "generatedFrom":  "WasteSolid_SourceData.xlf",
+    "generatedAt":  "2026-10-16T06:32:29Z",
+    "schemaVersion":  1,
+    "tables":  [
+                   {
+                       "name":  "Waste_CharacteristicsOfWasteTypes",
+                       "title":  "Characteristics of waste types",
+                       "variable":  "CCw, FCCw, OFw, dmw, DOCw, DOCFw, VTMw",
+                       "description":  "",
+                       "unit":  "fraction, fraction, fraction, fraction, t C/t, fraction, category",
+                       "source":  "VEERG 2026: Table A.4.1.1",
+                       "variation":  "VARIATION ON SOURCE: Added VTM category for each waste type to allow mapping between Table A.4.1.1 and Table A.4.1.2",
+                       "header":  [
+                                      "Waste types w",
+                                      "Carbon Content CCw (fraction)",
+                                      "Fossil Origin FCCw (fraction)",
+                                      "Oxidation Factor for open-burning OFw (fraction)",
+                                      "Dry matter content dmw (fraction)",
+                                      "Degradable organic carbon DOCw (t C/t)",
+                                      "Fraction of DOC that decomposes DOCFw (fraction)",
+                                      "VTM category"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Food",
+                                        0.38,
+                                        0,
+                                        0.71,
+                                        0.4,
+                                        0.15,
+                                        0.84,
+                                        "Food waste (including animal carcasses, spoiled animal feed or crop)"
+                                    ],
+                                    [
+                                        "Paper",
+                                        0.46,
+                                        0.01,
+                                        0.71,
+                                        0.9,
+                                        0.4,
+                                        0.49,
+                                        "Paper and cardboard"
+                                    ],
+                                    [
+                                        "Garden and green",
+                                        0.49,
+                                        0,
+                                        0.71,
+                                        0.4,
+                                        0.2,
+                                        0.47,
+                                        "Green waste (including crop residues or pruning wastes)"
+                                    ],
+                                    [
+                                        "Wood products (at time of harvest)",
+                                        0.5,
+                                        0,
+                                        0.71,
+                                        0.4,
+                                        0.43,
+                                        0.1,
+                                        "Wood"
+                                    ],
+                                    [
+                                        "Wood products (at end of life)",
+                                        0.5,
+                                        0,
+                                        0.71,
+                                        0.9,
+                                        0.43,
+                                        0.1,
+                                        "Wood"
+                                    ],
+                                    [
+                                        "Textiles",
+                                        0.5,
+                                        0.2,
+                                        0.71,
+                                        0.8,
+                                        0.24,
+                                        0.5,
+                                        "Textiles"
+                                    ],
+                                    [
+                                        "Sludge",
+                                        0.5,
+                                        0,
+                                        0.71,
+                                        0,
+                                        0.05,
+                                        0.5,
+                                        "Sludge"
+                                    ],
+                                    [
+                                        "Nappies",
+                                        0.7,
+                                        0.1,
+                                        0.71,
+                                        0.4,
+                                        0.24,
+                                        0.5,
+                                        "Textiles"
+                                    ],
+                                    [
+                                        "Rubber and leather",
+                                        0.67,
+                                        0.2,
+                                        0.71,
+                                        0.84,
+                                        0.39,
+                                        0.5,
+                                        "Rubber and leather"
+                                    ],
+                                    [
+                                        "Inert",
+                                        0.03,
+                                        1,
+                                        0.71,
+                                        0.9,
+                                        0,
+                                        0,
+                                        "Inert waste (including concrete, metal, plastic or glass)"
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "Waste_WasteVolumeToMassConversion",
+                       "title":  "Volume to mass conversion factor for various waste types",
+                       "variable":  "VTMw",
+                       "description":  "",
+                       "unit":  "t/m3",
+                       "source":  "VEERG 2026: Table A.4.1.2",
+                       "variation":  "",
+                       "header":  [
+                                      "Waste type w",
+                                      "VTMw"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Food waste (including animal carcasses, spoiled animal feed or crop)",
+                                        0.5
+                                    ],
+                                    [
+                                        "Paper and cardboard",
+                                        0.09
+                                    ],
+                                    [
+                                        "Green waste (including crop residues or pruning wastes)",
+                                        0.24
+                                    ],
+                                    [
+                                        "Wood",
+                                        0.15
+                                    ],
+                                    [
+                                        "Textiles",
+                                        0.14
+                                    ],
+                                    [
+                                        "Sludge",
+                                        0.72
+                                    ],
+                                    [
+                                        "Rubber and leather",
+                                        0.14
+                                    ],
+                                    [
+                                        "Inert waste (including concrete, metal, plastic or glass)",
+                                        0.42
+                                    ],
+                                    [
+                                        "Municipal solid waste",
+                                        0.36
+                                    ],
+                                    [
+                                        "Commercial and industrial waste",
+                                        0.33
+                                    ],
+                                    [
+                                        "Construction and demolition waste",
+                                        0.39
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "Waste_UnmanagedSolidWasteTreatmentParameters",
+                       "title":  "Parameters for Scope 1 waste disposal by unmanaged solid waste treatment types",
+                       "variable":  "MCFu, OFu, EFu_CH4",
+                       "description":  "",
+                       "unit":  "fraction, fraction, t CH4 / t waste",
+                       "source":  "VEERG 2026: Table A.4.1.3",
+                       "variation":  "",
+                       "header":  [
+                                      "Unmanaged solid waste treatment type u",
+                                      "MCFu (fraction)",
+                                      "OFu (fraction)",
+                                      "EFu_CH4 (t CH4 / t waste)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Unmanaged - deep",
+                                        0.8,
+                                        0,
+                                        0.0502
+                                    ],
+                                    [
+                                        "Unmanaged - shallow",
+                                        0.4,
+                                        0,
+                                        0.0251
+                                    ],
+                                    [
+                                        "Burial",
+                                        0.7,
+                                        0.1,
+                                        0.0395
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "Waste_BiologicalTreatmentEmissionFactors",
+                       "title":  "Emission factors for biological treatment of waste by greenhouse gas",
+                       "variable":  "EFCH4t, EFN2Ot, EFCH4 number, EFN2O number",
+                       "description":  "",
+                       "unit":  "t CH4 / t waste treated, t N2O / t waste treated, t CH4 / t waste treated, t N2O / t waste treated",
+                       "source":  "VEERG 2026: Table A.4.1.4",
+                       "variation":  "VARIATION ON SOURCE: Added EFCH4 number and EFN2O number columns for each biological treatment type.",
+                       "header":  [
+                                      "Biological treatment type t",
+                                      "EFCH4t (t CH4/t waste treated)",
+                                      "EFN2Ot (t N2O/t waste treated)",
+                                      "EFCH4 number",
+                                      "EFN2O number"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Composting",
+                                        "0.75 x 10-3",
+                                        "0.0943 x 10-3",
+                                        0.00075,
+                                        9.43E-05
+                                    ],
+                                    [
+                                        "Anaerobic digestion",
+                                        "1.00 x 10-3",
+                                        0,
+                                        0.001,
+                                        0
+                                    ]
+                                ]
+                   }
+               ]
+}
