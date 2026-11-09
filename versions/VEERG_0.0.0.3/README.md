@@ -1,6 +1,6 @@
 # VEERG 0.0.0.3
 
-**Download:** the workbooks are attached to the [GitHub release VEERG_0.0.0.3](https://github.com/zneagcrc/GEETA/releases/tag/VEERG_0.0.0.3). `VEERG_0.0.0.3.zip` there holds everything below in one file.
+**Download:** the workbooks are attached to the [GitHub release VEERG_0.0.0.3](https://github.com/zneagcrc/GEETA/releases/tag/VEERG_0.0.0.3). `VEERG_0.0.0.3.zip` there holds the workbooks, data and manifest in one file; `VEERG_0.0.0.3_tests.zip` holds the test set.
 
 This version includes various updates in every module adn enterprise, based on differences from VEERG pre-release documents to VEERG soft aunch documents versions 1.0 and 1.1.
 
@@ -14,6 +14,7 @@ _Released 2026-11-04. Supersedes 0.0.0.2._
 - `Enterprises/` - 8 whole-farm enterprise workbooks, same treatment.
 - `generated-sourcedata/` - 19 source-data lookup tables as JSON.
 - `manifest.json` - SHA-256 of every workbook and data file in this release.
+- `VEERG_0.0.0.3_tests.zip` (on the GitHub release) - the test set for comparing other VEERG-based calculators with these workbooks: test inputs and expected results (`Test/`), input labels (`InputFields/`), the VEERG equation files (`Modules/<Module>/*.xlf`) and the generated test workbooks (`TestExcel/`). Unzip it into the same folder as `VEERG_0.0.0.3.zip`.
 
 ## Not in this version
 
