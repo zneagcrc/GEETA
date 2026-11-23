@@ -1,0 +1,467 @@
+{
+    "generatedFrom":  "LULUCF_LandUseChange_SourceData.xlf",
+    "generatedAt":  "2026-11-18T14:15:13Z",
+    "schemaVersion":  1,
+    "tables":  [
+                   {
+                       "name":  "LULUCF_SourceData_EFNMineralisation",
+                       "title":  "Emission factors for N mineralisation when forestland is cleared for cropland, pasture or settlements",
+                       "variable":  "EF_crop, EF_pasture",
+                       "description":  "",
+                       "unit":  "t N2O-N/t N",
+                       "source":  "VEERG 2026: 16.3.2.3 Constant Parameters",
+                       "variation":  "",
+                       "header":  [
+                                      "Land use after clearing",
+                                      "Rainfall zone",
+                                      "EF"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Irrigated crop",
+                                        "Any",
+                                        0.007
+                                    ],
+                                    [
+                                        "Non-irrigated crop",
+                                        "Low rainfall",
+                                        0.0029
+                                    ],
+                                    [
+                                        "Non-irrigated crop",
+                                        "High rainfall",
+                                        0.008
+                                    ],
+                                    [
+                                        "Irrigated pasture",
+                                        "Any",
+                                        0.0059
+                                    ],
+                                    [
+                                        "Non-irrigated pasture",
+                                        "Any",
+                                        0.0018
+                                    ],
+                                    [
+                                        "Settlements",
+                                        "Any",
+                                        0.0018
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "LULUCF_SourceData_SOCStockChangeByIBRA",
+                       "title":  "Annual soil organic carbon stock change by IBRA7 region",
+                       "variable":  "O_r",
+                       "description":  "",
+                       "unit":  "t C/ha/yr",
+                       "source":  "VEERG 2026: Table 16.4",
+                       "variation":  "",
+                       "header":  [
+                                      "Bioregion",
+                                      "Stock change (t C/ha/yr)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Arnhem Coast",
+                                        -0.12
+                                    ],
+                                    [
+                                        "Arnhem Plateau",
+                                        -0.43
+                                    ],
+                                    [
+                                        "Australian Alps",
+                                        -0.09
+                                    ],
+                                    [
+                                        "Avon Wheatbelt",
+                                        -0.09
+                                    ],
+                                    [
+                                        "Brigalow Belt North",
+                                        -0.14
+                                    ],
+                                    [
+                                        "Brigalow Belt South",
+                                        -0.13
+                                    ],
+                                    [
+                                        "Ben Lomond",
+                                        -0.31
+                                    ],
+                                    [
+                                        "Broken Hill Complex",
+                                        -0.01
+                                    ],
+                                    [
+                                        "Burt Plain",
+                                        -0.07
+                                    ],
+                                    [
+                                        "Carnarvon",
+                                        -0.06
+                                    ],
+                                    [
+                                        "Central Arnhem",
+                                        -0.09
+                                    ],
+                                    [
+                                        "Central Kimberley",
+                                        -0.19
+                                    ],
+                                    [
+                                        "Central Ranges",
+                                        -0.13
+                                    ],
+                                    [
+                                        "Channel Country",
+                                        -0.04
+                                    ],
+                                    [
+                                        "Central Mackay Coast",
+                                        -0.4
+                                    ],
+                                    [
+                                        "Coolgardie",
+                                        -0.09
+                                    ],
+                                    [
+                                        "Cobar Peneplain",
+                                        -0.04
+                                    ],
+                                    [
+                                        "Cape York Peninsula",
+                                        -0.44
+                                    ],
+                                    [
+                                        "Daly Basin",
+                                        -0.21
+                                    ],
+                                    [
+                                        "Darwin Coastal",
+                                        -0.21
+                                    ],
+                                    [
+                                        "Dampierland",
+                                        -0.19
+                                    ],
+                                    [
+                                        "Desert Uplands",
+                                        -0.04
+                                    ],
+                                    [
+                                        "Davenport Murchison Ranges",
+                                        -0.07
+                                    ],
+                                    [
+                                        "Darling Riverine Plains",
+                                        -0.04
+                                    ],
+                                    [
+                                        "Einasleigh Uplands",
+                                        -0.25
+                                    ],
+                                    [
+                                        "Esperance Plains",
+                                        -0.17
+                                    ],
+                                    [
+                                        "Eyre Yorke Block",
+                                        -0.03
+                                    ],
+                                    [
+                                        "Finke",
+                                        -0.06
+                                    ],
+                                    [
+                                        "Flinders Lofty Block",
+                                        -0.02
+                                    ],
+                                    [
+                                        "Furneaux",
+                                        -0.43
+                                    ],
+                                    [
+                                        "Gascoyne",
+                                        -0.14
+                                    ],
+                                    [
+                                        "Gawler",
+                                        -0.03
+                                    ],
+                                    [
+                                        "Geraldton Sandplains",
+                                        -0.12
+                                    ],
+                                    [
+                                        "Gulf Fall and Uplands",
+                                        -0.13
+                                    ],
+                                    [
+                                        "Gibson Desert",
+                                        -0.16
+                                    ],
+                                    [
+                                        "Great Sandy Desert",
+                                        -0.09
+                                    ],
+                                    [
+                                        "Gulf Coastal",
+                                        -0.09
+                                    ],
+                                    [
+                                        "Gulf Plains",
+                                        -0.04
+                                    ],
+                                    [
+                                        "Great Victoria Desert",
+                                        -0.03
+                                    ],
+                                    [
+                                        "Hampton",
+                                        -0.14
+                                    ],
+                                    [
+                                        "Jarrah Forest",
+                                        -0.31
+                                    ],
+                                    [
+                                        "Kanmantoo",
+                                        -0.23
+                                    ],
+                                    [
+                                        "King",
+                                        -0.17
+                                    ],
+                                    [
+                                        "Little Sandy Desert",
+                                        -0.11
+                                    ],
+                                    [
+                                        "MacDonnell Ranges",
+                                        -0.06
+                                    ],
+                                    [
+                                        "Mallee",
+                                        -0.11
+                                    ],
+                                    [
+                                        "Murray Darling Depression",
+                                        -0.08
+                                    ],
+                                    [
+                                        "Mitchell Grass Downs",
+                                        -0.02
+                                    ],
+                                    [
+                                        "Mount Isa Inlier",
+                                        -0.08
+                                    ],
+                                    [
+                                        "Mulga Lands",
+                                        -0.06
+                                    ],
+                                    [
+                                        "Murchison",
+                                        -0.12
+                                    ],
+                                    [
+                                        "Nandewar",
+                                        -0.07
+                                    ],
+                                    [
+                                        "Naracoorte Coastal Plain",
+                                        -0.13
+                                    ],
+                                    [
+                                        "New England Tablelands",
+                                        -0.15
+                                    ],
+                                    [
+                                        "NSW North Coast",
+                                        -0.24
+                                    ],
+                                    [
+                                        "Northern Kimberley",
+                                        -0.32
+                                    ],
+                                    [
+                                        "NSW South Western Slopes",
+                                        -0.08
+                                    ],
+                                    [
+                                        "Nullarbor",
+                                        0
+                                    ],
+                                    [
+                                        "Ord Victoria Plain",
+                                        -0.16
+                                    ],
+                                    [
+                                        "Pine Creek",
+                                        -0.33
+                                    ],
+                                    [
+                                        "Pilbara",
+                                        -0.1
+                                    ],
+                                    [
+                                        "Riverina",
+                                        -0.05
+                                    ],
+                                    [
+                                        "South East Coastal Plain",
+                                        -0.26
+                                    ],
+                                    [
+                                        "South East Corner",
+                                        -0.26
+                                    ],
+                                    [
+                                        "South Eastern Highlands",
+                                        -0.03
+                                    ],
+                                    [
+                                        "South Eastern Queensland",
+                                        -0.37
+                                    ],
+                                    [
+                                        "Simpson Strzelecki Dunefields",
+                                        -0.03
+                                    ],
+                                    [
+                                        "Stony Plains",
+                                        -0.03
+                                    ],
+                                    [
+                                        "Sturt Plateau",
+                                        -0.1
+                                    ],
+                                    [
+                                        "Southern Volcanic Plain",
+                                        -0.25
+                                    ],
+                                    [
+                                        "Swan Coastal Plain",
+                                        -0.27
+                                    ],
+                                    [
+                                        "Sydney Basin",
+                                        -0.18
+                                    ],
+                                    [
+                                        "Tanami",
+                                        -0.12
+                                    ],
+                                    [
+                                        "Tasmanian Central Highlands",
+                                        -0.32
+                                    ],
+                                    [
+                                        "Tiwi Cobourg",
+                                        -0.2
+                                    ],
+                                    [
+                                        "Tasmanian Northern Midlands",
+                                        -0.18
+                                    ],
+                                    [
+                                        "Tasmanian Northern Slopes",
+                                        -0.4
+                                    ],
+                                    [
+                                        "Tasmanian South East",
+                                        -0.21
+                                    ],
+                                    [
+                                        "Tasmanian Southern Ranges",
+                                        -0.42
+                                    ],
+                                    [
+                                        "Tasmanian West",
+                                        -0.33
+                                    ],
+                                    [
+                                        "Victoria Bonaparte",
+                                        -0.22
+                                    ],
+                                    [
+                                        "Victorian Midlands",
+                                        -0.07
+                                    ],
+                                    [
+                                        "Warren",
+                                        -0.31
+                                    ],
+                                    [
+                                        "Wet Tropics",
+                                        -0.27
+                                    ],
+                                    [
+                                        "Yalgoo",
+                                        -0.05
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "LULUCF_SourceData_LandUseChangeActivities",
+                       "title":  "Land use change activities",
+                       "variable":  "j",
+                       "description":  "",
+                       "unit":  "",
+                       "source":  "VEERG 2026: 16.2 Land Use Change and Forestry",
+                       "variation":  "VARIATION OF SOURCE DATA: 'Is land clearing' and 'Land use after clearing' columns added to aid lookup. 'Land use after clearing' selects EFcrop (cropland) or EFpasture (grassland and settlements) in LULUCF_SourceData_EFNMineralisation.",
+                       "header":  [
+                                      "j",
+                                      "Land use change activity",
+                                      "Is land clearing",
+                                      "Land use after clearing"
+                                  ],
+                       "rows":  [
+                                    [
+                                        1,
+                                        "Land clearing (forest to cropland)",
+                                        "Yes",
+                                        "Crop"
+                                    ],
+                                    [
+                                        2,
+                                        "Land clearing (forest to grassland)",
+                                        "Yes",
+                                        "Pasture"
+                                    ],
+                                    [
+                                        3,
+                                        "Land clearing (forest to settlements)",
+                                        "Yes",
+                                        "Pasture"
+                                    ],
+                                    [
+                                        4,
+                                        "Revegetation by planting",
+                                        "No",
+                                        ""
+                                    ],
+                                    [
+                                        5,
+                                        "Human-induced natural regeneration",
+                                        "No",
+                                        ""
+                                    ],
+                                    [
+                                        6,
+                                        "Farm forestry",
+                                        "No",
+                                        ""
+                                    ],
+                                    [
+                                        7,
+                                        "Plantation forestry",
+                                        "No",
+                                        ""
+                                    ]
+                                ]
+                   }
+               ]
+}
