@@ -7,6 +7,7 @@ Published releases of the VEERG calculation workbooks. Each release has a folder
 <!-- releases:start -->
 | Version | Released | Contents | Download | Notes |
 |---|---|---|---|---|
+| [1.2.1.1](versions/VEERG_1.2.1.1/) | 2026-12-04 | 23 modules, 8 enterprises | [release](https://github.com/zneagcrc/GEETA/releases/tag/VEERG_1.2.1.1) | Restored Cotton Results - Inventory year row labels cleared by stale X_Table_Result named ranges |
 | [1.2.1](versions/VEERG_1.2.1/) | 2026-12-03 | 23 modules, 8 enterprises | [release](https://github.com/zneagcrc/GEETA/releases/tag/VEERG_1.2.1) | Fixed pasture beef scope 3 emission factor lookup formulas becoming hard coded values |
 | [1.2.0](versions/VEERG_1.2.0/) | 2026-12-03 | 23 modules, 8 enterprises | [release](https://github.com/zneagcrc/GEETA/releases/tag/VEERG_1.2.0) | Full LULUCF, improved product emissions intensity |
 | [0.0.0.7](versions/VEERG_0.0.0.7/) | 2026-11-27 | 23 modules, 8 enterprises | [release](https://github.com/zneagcrc/GEETA/releases/tag/VEERG_0.0.0.7) | LULUCF module published for the first time; manure management removed destinations replaced by a single fraction removed; Pigs stage 2 pathways restricted; cotton lint/seed allocation corrected to 83/17; sheep wool protein constants added; custom pasture yield in enterprises. |
