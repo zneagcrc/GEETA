@@ -1,0 +1,2443 @@
+{
+    "schemaVersion":  1,
+    "release":  "VEERG_1.2.1",
+    "released":  "2026-12-03",
+    "supersedes":  "VEERG_1.2.0",
+    "notes":  "Fixed pasture beef scope 3 emission factor lookup formulas becoming hard coded values",
+    "releaseUrl":  "https://github.com/zneagcrc/GEETA/releases/tag/VEERG_1.2.1",
+    "counts":  {
+                   "modules":  23,
+                   "enterprises":  8,
+                   "dataFiles":  23,
+                   "tests":  30
+               },
+    "workbooks":  [
+                      {
+                          "kind":  "module",
+                          "name":  "10_SolidWaste",
+                          "file":  "Modules/10_SolidWaste_VEERG_1.2.1.xlsx",
+                          "sha256":  "8c82d3779a010bdedc7a0b78497e4d7eb1470c90fd5ac8d7750c40b4938ec72a",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "11_Wastewater",
+                          "file":  "Modules/11_Wastewater_VEERG_1.2.1.xlsx",
+                          "sha256":  "58654aa8c80dad6756bf29d161271717c67dfafe8818b243ca115b986167379d",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "12_SupplementaryCO2",
+                          "file":  "Modules/12_SupplementaryCO2_VEERG_1.2.1.xlsx",
+                          "sha256":  "09a2d8b4a7a0329849e12debd31b1b7f4892bcd938a8f0f8be99aafe468eee14",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "13_Scope3",
+                          "file":  "Modules/13_Scope3_VEERG_1.2.1.xlsx",
+                          "sha256":  "e38ec62d38d796aef0acff10f75283cbc14615d2f99386b86ca18a9b226c88d7",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "14_Electricity_Scope2",
+                          "file":  "Modules/14_Electricity_Scope2_VEERG_1.2.1.xlsx",
+                          "sha256":  "38e29d2f782ef71a092832c5ac3848598e47ba0abbbc0bc8b606b0f48f86b35c",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "16_LULUCF",
+                          "file":  "Modules/16_LULUCF_VEERG_1.2.1.xlsx",
+                          "sha256":  "ba29aaf4dba3a930d45df7c0bc8d51ce065a8838c28ce8fa01b00a377230b376",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_1_Enteric_Feedlot",
+                          "file":  "Modules/3_1_Enteric_Feedlot_VEERG_1.2.1.xlsx",
+                          "sha256":  "e6f2bd15f2baea62cac29ced75e00f5c406f7e90a0fa9806a43604feb6825189",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_2_Enteric_BeefPasture",
+                          "file":  "Modules/3_2_Enteric_BeefPasture_VEERG_1.2.1.xlsx",
+                          "sha256":  "0f9c585f48a8c4f8a198b062e0db3e89eb96d703100d12bdae892482b7e6e616",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_3_Enteric_Dairy",
+                          "file":  "Modules/3_3_Enteric_Dairy_VEERG_1.2.1.xlsx",
+                          "sha256":  "cc5184cd4e693fef2676a26e9c346eba74612092553db6f74d78e6e8b4f1d168",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_4_Enteric_Sheep",
+                          "file":  "Modules/3_4_Enteric_Sheep_VEERG_1.2.1.xlsx",
+                          "sha256":  "ccaa0349e642925d1fda05682b2734b4572d710feea12c63b8be30a06046a865",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "3_5_Enteric_Pigs",
+                          "file":  "Modules/3_5_Enteric_Pigs_VEERG_1.2.1.xlsx",
+                          "sha256":  "ce6dcbcab463a38e217bc392aa996d612cd1d7f7273b1da6c7eb44ab24d6da39",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_1_ManureManagement_Feedlot",
+                          "file":  "Modules/4_1_ManureManagement_Feedlot_VEERG_1.2.1.xlsx",
+                          "sha256":  "35bbf4a104047aad3062a091d6dc4be1b9597ff6bc3e5fc29b04e34a548dfd9b",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_2_ManureManagement_BeefPasture",
+                          "file":  "Modules/4_2_ManureManagement_BeefPasture_VEERG_1.2.1.xlsx",
+                          "sha256":  "411bd76476cae406c5f94c3e3e79959556fdde943f72793248bab45df47dba8f",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_3_ManureManagement_Dairy",
+                          "file":  "Modules/4_3_ManureManagement_Dairy_VEERG_1.2.1.xlsx",
+                          "sha256":  "07f6aa7e0d174635cd2dd65e090d12329428e86f932ba2fc5ba63ce69b36089d",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_4_ManureManagement_Sheep",
+                          "file":  "Modules/4_4_ManureManagement_Sheep_VEERG_1.2.1.xlsx",
+                          "sha256":  "2168608ab6bfa7b047c3520864f9d9fdbf1082cf2c32448dd59c794ff01057d5",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_5_ManureManagement_Pigs",
+                          "file":  "Modules/4_5_ManureManagement_Pigs_VEERG_1.2.1.xlsx",
+                          "sha256":  "05b362553267bcc6f33f8d9c469ef357c9ff279f539013353038f00373220829",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "4_6_ManureManagement_Poultry",
+                          "file":  "Modules/4_6_ManureManagement_Poultry_VEERG_1.2.1.xlsx",
+                          "sha256":  "9e3593ae810a87626f840dde5321ac599fb05468a14531b3d6ee20335f5797a1",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "5_Fertiliser",
+                          "file":  "Modules/5_Fertiliser_VEERG_1.2.1.xlsx",
+                          "sha256":  "fe338bf3ba6f58441804e6972883a727282a514b24ad6e4e6c75cee29d02d32f",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "6_AgriculturalResidue",
+                          "file":  "Modules/6_AgriculturalResidue_VEERG_1.2.1.xlsx",
+                          "sha256":  "6fea969f680f00328695ffd8247023735799c7b59eba7d8c0a2536d0d975c4eb",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "7_RiceCultivation",
+                          "file":  "Modules/7_RiceCultivation_VEERG_1.2.1.xlsx",
+                          "sha256":  "9492bd529ce8b80d730db75f96d6948ae9a8074f5a97f2634dac000637432be0",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "8_Fuel",
+                          "file":  "Modules/8_Fuel_VEERG_1.2.1.xlsx",
+                          "sha256":  "43aa5e8ed3b1493501b7406fbbf8d78ccf569caca49f244e7eb2eb1e71c27b85",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "9_Refrigerants",
+                          "file":  "Modules/9_Refrigerants_VEERG_1.2.1.xlsx",
+                          "sha256":  "ddefef7ff0ffec37232f73a24dd85eaf6696b6b22008c1146c5e3e4656599483",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "module",
+                          "name":  "Common",
+                          "file":  "Modules/Common_VEERG_1.2.1.xlsx",
+                          "sha256":  "58482c2ec9226441f9e19d54248dc63b80d098cdbc7568779f0c70d2dda7ed0d",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_CroppingCotton",
+                          "file":  "Enterprises/Enterprise_CroppingCotton_VEERG_1.2.1.xlsx",
+                          "sha256":  "fee98df870e5baac826e74b0614e11c601844a6a9ce6c899285930c64cf7de77",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_CroppingGrains",
+                          "file":  "Enterprises/Enterprise_CroppingGrains_VEERG_1.2.1.xlsx",
+                          "sha256":  "2025fce3833048046db11ff77211c409e14c05771a0c9c1eae6f92e05342697f",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Dairy",
+                          "file":  "Enterprises/Enterprise_Dairy_VEERG_1.2.1.xlsx",
+                          "sha256":  "676c814fcef6832610ab396223378ec6d428af52746eeb2b79d8b8e44e06c7d3",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Feedlot",
+                          "file":  "Enterprises/Enterprise_Feedlot_VEERG_1.2.1.xlsx",
+                          "sha256":  "7d639cda6477ee8a2e4c4b99381530fb01d8bd23fc40a6207f987399ca2e75f7",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_PastureBeef",
+                          "file":  "Enterprises/Enterprise_PastureBeef_VEERG_1.2.1.xlsx",
+                          "sha256":  "de51b6d530614b18cecc11d2730da87a8a842a4dc468eeedc51100153bc821aa",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Pigs",
+                          "file":  "Enterprises/Enterprise_Pigs_VEERG_1.2.1.xlsx",
+                          "sha256":  "0110e6ef3ae23defa40a9df27bfdcd92034c6f28e7020a148e68b0c9eb8ce0ea",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Poultry",
+                          "file":  "Enterprises/Enterprise_Poultry_VEERG_1.2.1.xlsx",
+                          "sha256":  "52aff30689a4a2b98bcda5b76107bcf2980221d55dd84f8b630f752bbbf64636",
+                          "notes":  ""
+                      },
+                      {
+                          "kind":  "enterprise",
+                          "name":  "Enterprise_Sheep",
+                          "file":  "Enterprises/Enterprise_Sheep_VEERG_1.2.1.xlsx",
+                          "sha256":  "e3575238fd3f8d3e1208025e56a8149989502ff1771dd702766705a59ffb03a9",
+                          "notes":  ""
+                      }
+                  ],
+    "dataFiles":  [
+                      {
+                          "file":  "generated-sourcedata/AgResidue_SourceData.sourcedata.json",
+                          "sha256":  "8e527d0c26c6a3375163c7f0b83665f1a7e7a57dd495a0060107bdccd95fbe4f"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Aquaculture_SourceData.sourcedata.json",
+                          "sha256":  "fd4aed6801780613b715eece7594afc817883ccb4e7b19cc229e36b9e0876e96"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Common_SourceData.sourcedata.json",
+                          "sha256":  "dcacc81aa03b167ac751c441f024819e4f58f4d826b852d78a8439cce96d8972"
+                      },
+                      {
+                          "file":  "generated-sourcedata/CommonCropping_SourceData.sourcedata.json",
+                          "sha256":  "5aec58b24a04a64a911c1919c7a82990772534a105a229824c6b96ae777723c9"
+                      },
+                      {
+                          "file":  "generated-sourcedata/CommonLivestock_SourceData.sourcedata.json",
+                          "sha256":  "372fa9535c8db5d9f07840822bca604f2d83856861d2bd0e7daebec074fa613e"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Electricity_SourceData.sourcedata.json",
+                          "sha256":  "03b54a16abf55ab6fe9543fe0cfede2312e32e14fc81220deef264502eaecc55"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Fertiliser_SourceData.sourcedata.json",
+                          "sha256":  "674d8e1734ae260ef99a6eb0c7b75e51a41e60a5a4442e76b1002802f1606184"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Fuel_SourceData.sourcedata.json",
+                          "sha256":  "8ab937684bf1c77c1936f911dfd1497c421ee1da63bfa5f2e2ad1f6613607a0f"
+                      },
+                      {
+                          "file":  "generated-sourcedata/LULUCF_LandUseChange_SourceData.sourcedata.json",
+                          "sha256":  "7919d1c2819132c59fdd9ea1e64760daac9ffec7b79e59a7e64b138c1730e4ae"
+                      },
+                      {
+                          "file":  "generated-sourcedata/LULUCF_PerennialWoodyCrops_SourceData.sourcedata.json",
+                          "sha256":  "c192ae197f3af7ca5d61c88be0f7727da0aa7f4069a6c0135ffd7ae645720b53"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Refrigerants_SourceData.sourcedata.json",
+                          "sha256":  "62c3f53d0edbd1e5d1f2ccc9a6d6df71c56ffdd133a04de6dacf71da036f73d6"
+                      },
+                      {
+                          "file":  "generated-sourcedata/RiceCultivation_SourceData.sourcedata.json",
+                          "sha256":  "e79929d02d2811221e783e2ff0575cab4ffe7536b6491aef9b5154723cf1e04d"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Scope3_SourceData.sourcedata.json",
+                          "sha256":  "70a27a1e9cd0d83fd1e834ffc18f248d2911645714947ced0971983573b99666"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Dairy.sourcedata.json",
+                          "sha256":  "d9f25bf96bcd0ff768585b7e42b68970c1f5d01b4c24d03066eea76362e5b95d"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Feedlot.sourcedata.json",
+                          "sha256":  "5b77d01ee0773c7417a559d2241e782d94a19d2276adf92cc1d4d851f2a5cb72"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_OtherLivestock.sourcedata.json",
+                          "sha256":  "51fb9fde7d11772b6e6ec2e200fc3b5fdc23afa4c0bceb669c0c4be8040adf7a"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_PastureBeef.sourcedata.json",
+                          "sha256":  "5531e6b3b45f2dc2ec6e38ff226f7cf8de4f3eaa6a4feb658c896e85d93dcde4"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Pigs.sourcedata.json",
+                          "sha256":  "4e576b7c5807a8ca96a5ca560dec0b7783d6606e3aaca156961fa61cb0bf0a79"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Poultry.sourcedata.json",
+                          "sha256":  "ae6a6ba3307fe4ab08b292e5df04b838950b058d9990e1299d753ce7adcd28a2"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_Sheep.sourcedata.json",
+                          "sha256":  "20ce563d0e31a6499a66be3dfb3477e395c70350db062e3dffcea77b71079622"
+                      },
+                      {
+                          "file":  "generated-sourcedata/SourceData_SugarCane.sourcedata.json",
+                          "sha256":  "c838a4f4bc8e81934b40f19f9e9e6b32651e08adacff6158f128f60e465c9279"
+                      },
+                      {
+                          "file":  "generated-sourcedata/WasteSolid_SourceData.sourcedata.json",
+                          "sha256":  "92e3ae686cccb7f9b1e1c690e7dd43afd90b3b30107f5204509bc00173f7b318"
+                      },
+                      {
+                          "file":  "generated-sourcedata/Wastewater_SourceData.sourcedata.json",
+                          "sha256":  "3242dcec83332551713f33f2cf4a979f1adf792e3372954caabf7f498715842d"
+                      }
+                  ],
+    "toolingContract":  {
+                            "version":  3
+                        },
+    "tests":  {
+                  "asset":  "VEERG_1.2.1_tests.zip",
+                  "sha256":  "be4873ccf26aed3e72ad5f93a35d7a8a1de10088386c7d0f097c980934ba63b1",
+                  "config":  "Test/Test.json",
+                  "files":  [
+                                {
+                                    "path":  "InputFields/_overrides/Enterprise_EnvironmentalPlantings.json",
+                                    "sha256":  "daf01d572279db9ec47237b8113cf05314426a3d71646b44f00e0a1c0d431d64"
+                                },
+                                {
+                                    "path":  "InputFields/_overrides/Enterprise_PastureBeef.json",
+                                    "sha256":  "8abd32151d3b8a0c0f3c8e9cfb3ae3df832196165aa24fe23cd1dc50c3db07f7"
+                                },
+                                {
+                                    "path":  "InputFields/_validation-rules.json",
+                                    "sha256":  "abf3ed2edd2115adebe9f9f652f9a548ee3697420165f64b394c39733b062c4a"
+                                },
+                                {
+                                    "path":  "InputFields/AgriculturalResidue_InputFields.json",
+                                    "sha256":  "1da577b14a218b92c00d8f41a5a3e4a02db0ad5cea11aff999f3681c779a0196"
+                                },
+                                {
+                                    "path":  "InputFields/Common_InputFields.json",
+                                    "sha256":  "72d1dd94d17da5bee3a8327df47b9799d3a43e685897870ffd8fdc6b78dd95f8"
+                                },
+                                {
+                                    "path":  "InputFields/Electricity_Scope2_InputFields.json",
+                                    "sha256":  "c46f2f117236ddc28f136923fb28ef8e92cee079f588b2e60d188324077aec33"
+                                },
+                                {
+                                    "path":  "InputFields/Enteric_BeefPasture_InputFields.json",
+                                    "sha256":  "bc032de8673b43b9c8779bb183937f09f6c6fbe57a16cff6f6db37f5c4c4d7af"
+                                },
+                                {
+                                    "path":  "InputFields/Enteric_Dairy_InputFields.json",
+                                    "sha256":  "69122e64c6497f33fd28404f4319f17a0dc5fa96d1e10fd1454347045f3f8af0"
+                                },
+                                {
+                                    "path":  "InputFields/Enteric_Feedlot_InputFields.json",
+                                    "sha256":  "7da36c0879502ab466db1b44a651a94f8da09a10b7a5e137bb945e19fe535762"
+                                },
+                                {
+                                    "path":  "InputFields/Enteric_OtherLivestock_InputFields.json",
+                                    "sha256":  "d534c65d67384ea6df8fa17103940331081377c40ac87a945d67c0563a2ee843"
+                                },
+                                {
+                                    "path":  "InputFields/Enteric_Pigs_InputFields.json",
+                                    "sha256":  "541072405a0a0f1acc6d3151ca3c2e76c590db56d67d136ef72c8fa3db893f4c"
+                                },
+                                {
+                                    "path":  "InputFields/Enteric_Sheep_InputFields.json",
+                                    "sha256":  "332cd7454f81951b67cb93420e351a2774e0d952049b7f6ecfec8d22f1ddd650"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_CroppingCotton_InputFields.json",
+                                    "sha256":  "f8e68f1c0d328bc9d4b0b63f114b04f55fe2a964d4c294d1f0eb753f1f12aeac"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_CroppingGrains_InputFields.json",
+                                    "sha256":  "4caa5a33a971cf2fb3b46cf935d4a74d8724fbf3edde92c22092f38da17f3220"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_Dairy_InputFields.json",
+                                    "sha256":  "695ab3fb8dad7e3bfd46b410e805370f372507bca6f12daa84b30c002faf2f05"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_Feedlot_InputFields.json",
+                                    "sha256":  "e152505e49da14cf64743c7425f43fbe1696fd39ca845aaef223dcb7c1e257f3"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_HorticulturePerennial_InputFields.json",
+                                    "sha256":  "5289d773f365a6111e9b5db60995de2cbb86b7e56520abb262ccb9ea1a160159"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_PastureBeef_InputFields.json",
+                                    "sha256":  "674d86c01bc196319ad9e7f1bd25f5ea4a5a85d3fa0e34504f5c19826aa315f9"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_Pigs_InputFields.json",
+                                    "sha256":  "244f7c5030d23278f001dffe484300d49e4aef0e761cb1ba6636c9493c73769a"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_Poultry_InputFields.json",
+                                    "sha256":  "c3b0c8bd0a3da00ba11f86ff531826c5c94b4f9204ef1e16ae5e35e233c8071b"
+                                },
+                                {
+                                    "path":  "InputFields/Enterprise_Sheep_InputFields.json",
+                                    "sha256":  "617ebf56419d643a391ef052c0a82338f7bb39cd3a7b02004e5e808b5f8a1c71"
+                                },
+                                {
+                                    "path":  "InputFields/Fertiliser_InputFields.json",
+                                    "sha256":  "5fb4de8b7f66c4cac73b75d81ef4953c6eb8bdd9aab424a71526adf40c4d4b77"
+                                },
+                                {
+                                    "path":  "InputFields/Fuel_InputFields.json",
+                                    "sha256":  "9487f8fb6d2e44388b9035dfed1e2d4dc482e10575ec878c4b9a2acbb34b8f9f"
+                                },
+                                {
+                                    "path":  "InputFields/LULUCF_InputFields.json",
+                                    "sha256":  "b52f48d45537f98e65dcf67a22d18c6e252c60a3aa602207e256a09776675677"
+                                },
+                                {
+                                    "path":  "InputFields/ManureManagement_BeefPasture_InputFields.json",
+                                    "sha256":  "53a438e11827880ff20d101bb4a1bcad7882fae2d5b73d17ab88d76cf0fb838c"
+                                },
+                                {
+                                    "path":  "InputFields/ManureManagement_Dairy_InputFields.json",
+                                    "sha256":  "aa93f598a79e104592c4175da945df758d885d4d3fa21878cd0974413b437259"
+                                },
+                                {
+                                    "path":  "InputFields/ManureManagement_Feedlot_InputFields.json",
+                                    "sha256":  "0c526357a03244d27bc9b3684ffca434f7be5bbb8f976dac94fe4e8df8a730e0"
+                                },
+                                {
+                                    "path":  "InputFields/ManureManagement_OtherLivestock_InputFields.json",
+                                    "sha256":  "a8922ddb2ba5b90ee8240e1aee105996b164045e09bd033039cad550dfd9b31f"
+                                },
+                                {
+                                    "path":  "InputFields/ManureManagement_Pigs_InputFields.json",
+                                    "sha256":  "b0f855fe880f2d1bd53679bc9515fc561f58f731d4e759f424e11fb99b9ac63e"
+                                },
+                                {
+                                    "path":  "InputFields/ManureManagement_Poultry_InputFields.json",
+                                    "sha256":  "3282aff0986435e72a416c4a88c01f4f39ab0ebe94ed66f2149a880921a03a69"
+                                },
+                                {
+                                    "path":  "InputFields/ManureManagement_Sheep_InputFields.json",
+                                    "sha256":  "c7ec7225c737e0360e186f0a8b2c1f6f27f521cbca73d1dc83baa3302e9c7b51"
+                                },
+                                {
+                                    "path":  "InputFields/Refrigerants_InputFields.json",
+                                    "sha256":  "ed2cee6f7e636c5d86bf1112170ba86348dcf05f4d59452b4aa2ed78b26f1055"
+                                },
+                                {
+                                    "path":  "InputFields/RiceCultivation_InputFields.json",
+                                    "sha256":  "d8270000fd05bac1563182214acabc6794d8af4de87423d147f5a7ce8b11b550"
+                                },
+                                {
+                                    "path":  "InputFields/Scope3_InputFields.json",
+                                    "sha256":  "16f22ee02c9274fa7a84bb4b92f7d0c9889cdb16cf62a51882c007c7a4c92e47"
+                                },
+                                {
+                                    "path":  "InputFields/SolidWaste_InputFields.json",
+                                    "sha256":  "d3188f88ed3ea8c3a914e8e6b97684c1b70a57871cbc6de3c40d306955e0b9b3"
+                                },
+                                {
+                                    "path":  "InputFields/SupplementaryCO2_InputFields.json",
+                                    "sha256":  "104fd0566dd8243815bad7601a6179af14163da8e7bce5f969041155be8e8921"
+                                },
+                                {
+                                    "path":  "InputFields/Wastewater_InputFields.json",
+                                    "sha256":  "2493c69c903b809fabb8436c13a6f47a214ac930892619067d7a868d26dc2dd1"
+                                },
+                                {
+                                    "path":  "Modules/AgriculturalResidueManagement/AgResidue_Equations_CropResidue.xlf",
+                                    "sha256":  "4490bd601482d4710817a6e4617296244db087dc12a2cd8898c98439e067d66d"
+                                },
+                                {
+                                    "path":  "Modules/AgriculturalResidueManagement/AgResidue_Equations_FieldBurning.xlf",
+                                    "sha256":  "6c4348c84ad1ba2cb460c76c5969963e438f7d938b8bdf0d481d60e35330d293"
+                                },
+                                {
+                                    "path":  "Modules/AgriculturalResidueManagement/AgResidue_Equations_Leaching.xlf",
+                                    "sha256":  "241c328b3c96b0af9ee47273be859f973c56c4d7e8d29aafcd0737b598c0ad0e"
+                                },
+                                {
+                                    "path":  "Modules/AgriculturalResidueManagement/AgResidue_Equations_PastureResidue.xlf",
+                                    "sha256":  "17ab03daa1c4d910b98aefdab8a51f5a213e27b0341cedb55cea12a808bd86ba"
+                                },
+                                {
+                                    "path":  "Modules/AgriculturalResidueManagement/AgResidue_SourceData.xlf",
+                                    "sha256":  "648f797ea9133752fa2c8527125568bf425678c777a3d7bda6da3156f39dc385"
+                                },
+                                {
+                                    "path":  "Modules/Aquaculture/Aquaculture_Equations.xlf",
+                                    "sha256":  "fa89d4267c80bce3efad2d4e5734b9f706415a23418decd9093eeae23a811c0e"
+                                },
+                                {
+                                    "path":  "Modules/Aquaculture/Aquaculture_SourceData.xlf",
+                                    "sha256":  "b89ddce905e0ccd3222b5fdf16cba4aec4fad667bf1a75ab5b5c538e7623b594"
+                                },
+                                {
+                                    "path":  "Modules/Common/Common_Equations.xlf",
+                                    "sha256":  "2eb492c39372a412486bf6074df018955b272e8e7f0d9fd660867ab7bad47995"
+                                },
+                                {
+                                    "path":  "Modules/Common/Common_InputFunctions.xlf",
+                                    "sha256":  "78e767cf0d6ae37f65a70c126bab2e3d043b0a5dfa85e1eb218f9bf7f5cc6475"
+                                },
+                                {
+                                    "path":  "Modules/Common/Common_SourceData.xlf",
+                                    "sha256":  "8a614e7cbb24618347567792a362fa99a16190a79c91720bc6603de31e516a39"
+                                },
+                                {
+                                    "path":  "Modules/Common/CommonAgSoils_Equations.xlf",
+                                    "sha256":  "416b523bcb5a738a9ea8ae09f938dd5517fb227066b93ca86a99547dc58f1a15"
+                                },
+                                {
+                                    "path":  "Modules/Common/CommonCropping_InputFunctions.xlf",
+                                    "sha256":  "df31739d8ced2bc8ee930408cdbb338d54befe40bf2f5f4e0dfa8ade4cff48dd"
+                                },
+                                {
+                                    "path":  "Modules/Common/CommonCropping_SourceData.xlf",
+                                    "sha256":  "4c13ed163bbf0ae08f404f2efb3d493cf9afd0b7ab6a3387bc73b7bc21ae775c"
+                                },
+                                {
+                                    "path":  "Modules/Common/CommonLivestock_InputFunctions.xlf",
+                                    "sha256":  "45aab7e2e0cc3a1642e6f9a72610d32aafce9b0802a56e27ecc9a6b895aff9cf"
+                                },
+                                {
+                                    "path":  "Modules/Common/CommonLivestock_SourceData.xlf",
+                                    "sha256":  "1a137a36de75dda590b57371c8a8c57d9319e7e4fc3bf2b1815145e8281a77d9"
+                                },
+                                {
+                                    "path":  "Modules/Electricity/Electricity_Equations.xlf",
+                                    "sha256":  "c5998fae51b026d7b80890734b39743e1d6e3ea20ba80384d83c21138b3384e0"
+                                },
+                                {
+                                    "path":  "Modules/Electricity/Electricity_SourceData.xlf",
+                                    "sha256":  "9606faca12bb899ab2032e70b5b56b299065b8ee5da94f0ecffa44277271cbc0"
+                                },
+                                {
+                                    "path":  "Modules/EntericMethane/Dairy/EntericMethane_Dairy_Equations.xlf",
+                                    "sha256":  "c76fad704b350c00b44c4f65266e20d0742043861a7cd1b180a5cbc4d24d5bf9"
+                                },
+                                {
+                                    "path":  "Modules/EntericMethane/Feedlot/EntericMethane_Feedlot_Equations.xlf",
+                                    "sha256":  "71a14b03a3cb1841afbc530e90428382a1fb62e897fa7084ea5e4842627308f8"
+                                },
+                                {
+                                    "path":  "Modules/EntericMethane/OtherLivestock/EntericMethane_OtherLivestock_Equations.xlf",
+                                    "sha256":  "e8bc36ea85492e6a136423cc62f9772a9d2000a9f7c98cbeee25c8a7a4ebf199"
+                                },
+                                {
+                                    "path":  "Modules/EntericMethane/PastureBeef/EntericMethane_PastureBeef_Equations.xlf",
+                                    "sha256":  "9562db24e850801f00a1a10043634289abb194ae2aec396801b7ba1207c05063"
+                                },
+                                {
+                                    "path":  "Modules/EntericMethane/Pigs/EntericMethane_Pigs_Equations.xlf",
+                                    "sha256":  "1cb0875c72d216ff59b04427cf21dcee45017e78178b8ee200674e20e38ba1ad"
+                                },
+                                {
+                                    "path":  "Modules/EntericMethane/Sheep/EntericMethane_Sheep_Equations.xlf",
+                                    "sha256":  "d2894e41ec1963cd779eeff83723fcd94eda5d92dc231245e14aed18c04863b8"
+                                },
+                                {
+                                    "path":  "Modules/Fertiliser/Fertiliser_Equations_AtmosphericDeposition.xlf",
+                                    "sha256":  "090358af07d6dea1bd3b5fe7f3e20e21e8cae86d796f4d5634418ec3683aca6e"
+                                },
+                                {
+                                    "path":  "Modules/Fertiliser/Fertiliser_Equations_InorganicCO2.xlf",
+                                    "sha256":  "63222f80fc72130e75b8d7d2fcf807d3089ad968b7abdf7316cb97fe1b01e15e"
+                                },
+                                {
+                                    "path":  "Modules/Fertiliser/Fertiliser_Equations_InorganicN2O.xlf",
+                                    "sha256":  "b3654837d9e6973fcea6a2c8eff39ca721cfb44bc557d07789a61e2b6f8be425"
+                                },
+                                {
+                                    "path":  "Modules/Fertiliser/Fertiliser_Equations_LeachingAndRunoff.xlf",
+                                    "sha256":  "9017aefd771dc99ca583408ab9fd75669d5c6337ce307704cff7b97ec02dc76d"
+                                },
+                                {
+                                    "path":  "Modules/Fertiliser/Fertiliser_Equations_Lime.xlf",
+                                    "sha256":  "aea46547dc926cde1c37962950722dedbb215b1760b429f7311c4199c6550161"
+                                },
+                                {
+                                    "path":  "Modules/Fertiliser/Fertiliser_Equations_OrganicN2O.xlf",
+                                    "sha256":  "870eb2ec6513ce61f244b4b6810f6c864ec5e2613a8e2b2648530ddb182cf627"
+                                },
+                                {
+                                    "path":  "Modules/Fertiliser/Fertiliser_InputFunctions.xlf",
+                                    "sha256":  "befb4cfd6f562c5c0c59e5e88635bf672d843facab2f669d1a96b4e493e07789"
+                                },
+                                {
+                                    "path":  "Modules/Fertiliser/Fertiliser_SourceData.xlf",
+                                    "sha256":  "fb88dcde6667d78b1dfaeb9fba2d36d00eb5e1b4af892fa57b4ab05372a25ad7"
+                                },
+                                {
+                                    "path":  "Modules/Fuel/Fuel_Equations.xlf",
+                                    "sha256":  "d5ea286671a9c0ea2654c02613e86633b08d409785dce87b57458aa4f190a088"
+                                },
+                                {
+                                    "path":  "Modules/Fuel/Fuel_InputFunctions.xlf",
+                                    "sha256":  "08f146221cf91ecd5978eccdfe2e58690556962d533356611e29d7445faaf481"
+                                },
+                                {
+                                    "path":  "Modules/Fuel/Fuel_SourceData.xlf",
+                                    "sha256":  "b831ff49c2cadd09c5f9e756f9743a2d99645b442f39d81ddbf898d0e7dfc7e1"
+                                },
+                                {
+                                    "path":  "Modules/InputFunctions/InputFunctions_Dairy.xlf",
+                                    "sha256":  "96f493b82fafee65d2b37d8f0d9f8dfc699b05e2c85c83777ac310e8dc0c3f90"
+                                },
+                                {
+                                    "path":  "Modules/InputFunctions/InputFunctions_PastureBeef.xlf",
+                                    "sha256":  "ce72ba9ae081393d20e21bebcc31ff82c5cded0934221cf0fee372f7df47e7af"
+                                },
+                                {
+                                    "path":  "Modules/InputFunctions/InputFunctions_Pigs.xlf",
+                                    "sha256":  "8d70e7d2c0f2abc9b8cd1142840d392d9bb7c90c000c6a34696e7655c21516f9"
+                                },
+                                {
+                                    "path":  "Modules/InputFunctions/InputFunctions_Sheep.xlf",
+                                    "sha256":  "ef92efe78a75589cf7c9ecf34c96d8921c9200658ec658bdb176460b2d19b189"
+                                },
+                                {
+                                    "path":  "Modules/LULUCF/LULUCF_LandUseChange_Equations.xlf",
+                                    "sha256":  "7c3cde911f7cd33ec4eb5814d5bbbcf00ee16fdb4296a775f6f1ff015796dc37"
+                                },
+                                {
+                                    "path":  "Modules/LULUCF/LULUCF_LandUseChange_InputFunctions.xlf",
+                                    "sha256":  "6b73685d2458e1cfebee79423fe5c08a936b390ab249728309f70ec14de20604"
+                                },
+                                {
+                                    "path":  "Modules/LULUCF/LULUCF_LandUseChange_SourceData.xlf",
+                                    "sha256":  "f23f74ede40371458f4c59362b0cc0f2d33e344cb3eac926f97d109018f53a4b"
+                                },
+                                {
+                                    "path":  "Modules/LULUCF/LULUCF_PerennialWoodyCrops_Equations.xlf",
+                                    "sha256":  "9c4698c4e1b88b0eae374d360bdd7d6974e0adc1e25cfe590f725bb554563ae8"
+                                },
+                                {
+                                    "path":  "Modules/LULUCF/LULUCF_PerennialWoodyCrops_InputFunctions.xlf",
+                                    "sha256":  "8a2db25b3384a873f58f023c0cc936dfe9a5921846870fd42a1916530dc9f401"
+                                },
+                                {
+                                    "path":  "Modules/LULUCF/LULUCF_PerennialWoodyCrops_SourceData.xlf",
+                                    "sha256":  "b171c01c63beb680b9c06ab20aef792bf86506918505ef45910873869f2fde22"
+                                },
+                                {
+                                    "path":  "Modules/LULUCF/LULUCF_Savanna_Equations.xlf",
+                                    "sha256":  "eeb6ff49e417e89ab8bcf7816c23691c8c2665e27f10a1c311a37c63f812bc69"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Dairy/MMS_Dairy_AtmosphericDeposition_Equations.xlf",
+                                    "sha256":  "7ef12f796b5f20288a08260058bebf939f29f8336027fd42005254f7d6b0868b"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Dairy/MMS_Dairy_LeachingAndRunoff_Equations.xlf",
+                                    "sha256":  "c3b5eea44549e1ac9f1d423339b7dbbfb4cbc836f4ff3c91943b99b6a2b43dfb"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Dairy/MMS_Dairy_ManureAppliedToSoils_Equations.xlf",
+                                    "sha256":  "2f1f3df843d6e86712b7b4b17337fd988b3c5f4282445352ad1c30500ae1043d"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Dairy/MMS_Dairy_Methane_Equations.xlf",
+                                    "sha256":  "657f195f6f1f48df0a4d39a43a79dfb3eba3892a1ee7502d48c27cb091b42183"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Dairy/MMS_Dairy_N2ODirect_Equations.xlf",
+                                    "sha256":  "307dfb612462e8752e9cddc0f74665a4a9de6f839bd2f7ff8c5ebe04217a0f21"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Dairy/MMS_Dairy_Soil_AtmosphericDeposition_Equations.xlf",
+                                    "sha256":  "e91a457d4547d5c5d6b9a6d284b7fb4da643bdfabebcf775484a99d2a037037a"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Dairy/MMS_Dairy_Soil_LeachingAndRunoff_Equations.xlf",
+                                    "sha256":  "80dccdf10349422baeee8338c45f0c3c5c2b2e8ef09369831633b88264553e78"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Dairy/MMS_Dairy_Soil_N2ODirect_Equations.xlf",
+                                    "sha256":  "00b6e84b20e0ed400035c62ba4ffb85c3c3b4254190c8c275fd656f57655a295"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Feedlot/MMS_Feedlot_AtmosphericDeposition_Equations.xlf",
+                                    "sha256":  "42dd59df7632bd69975e281db9b7d6eb15f88d22e519dcdc32e55019e9236a54"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Feedlot/MMS_Feedlot_ManureAppliedToSoils_Equations.xlf",
+                                    "sha256":  "7eff663bb3cc0bc462c475f3abd6abfdc0b7247bf169af1036d6988c6b34e154"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Feedlot/MMS_Feedlot_Methane_Equations.xlf",
+                                    "sha256":  "ce2690258656a514f4e4474c11a7eefdd93724fe2f4f9a75a17df4bebc458489"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Feedlot/MMS_Feedlot_N2ODirect_Equations.xlf",
+                                    "sha256":  "c299f488830b169f7133c0d9f8b49c5766b490d6f62831a367919d6247f4a037"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/OtherLivestock/MMS_OtherLivestock_Methane_Equations.xlf",
+                                    "sha256":  "c9756ec258c4164b7769dfdf0bd6b464985899e8b971561b83bc44e12d322fbb"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/OtherLivestock/MMS_OtherLivestock_Soil_AtmosphericDeposition.xlf",
+                                    "sha256":  "e0c6c67b3855abd14ebfe157520096179a2945790f3ec50a8202f565b1c841db"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/OtherLivestock/MMS_OtherLivestock_Soil_LeachingAndRunoff.xlf",
+                                    "sha256":  "c461b1eada82c7e6fc4576dda0ad76c7ed93c6226adb1652e5e47ab3dd4a8d58"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/OtherLivestock/MMS_OtherLivestock_Soil_N2ODirect_Equations.xlf",
+                                    "sha256":  "0996fc943dc8e9f1ac0390cbd9995f5c7c36160e7783482cfaa8df3fdc038435"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/PastureBeef/MMS_PastureBeef_Methane_Equations.xlf",
+                                    "sha256":  "0d77ea3af204a606a33835e916ca4021440b773c631943f16c18a055d5f9a569"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/PastureBeef/MMS_PastureBeef_Soil_AtmosphericDeposition.xlf",
+                                    "sha256":  "c6a8480ffa2308bcb53886338e6e7d1c0a8c6169a118ec0589e81f96a3846339"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/PastureBeef/MMS_PastureBeef_Soil_LeachingAndRunoff.xlf",
+                                    "sha256":  "9e30f1d0c5896c569abfa413eb8002a9e41cd709c2ba15e406040793283553db"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/PastureBeef/MMS_PastureBeef_Soil_N2ODirect_Equations.xlf",
+                                    "sha256":  "2284e58ae1da11775f83a5326296ba1e01d210b658fb7e3122713ac2605b815a"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Pigs/MMS_Pigs_AtmosphericDeposition_Equations.xlf",
+                                    "sha256":  "ead724c57834858259f5e1368fb4fe03386a1185f5deb882461639a314b1b98b"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Pigs/MMS_Pigs_LeachingAndRunoff_Equations.xlf",
+                                    "sha256":  "cdba537854b190502534069d8de4cd60b097342de1fbbfed4a2a3cb91c7a2645"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Pigs/MMS_Pigs_ManureAppliedToSoils_Equations.xlf",
+                                    "sha256":  "189677d2503e357a088c537214655f98b0212d7eed06a5936d6e1524384ad080"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Pigs/MMS_Pigs_Methane_Equations.xlf",
+                                    "sha256":  "e86e4c571b1c660dc4be2fb0d9ec6e832c7e36ef22d30f8739e23e02312078a8"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Pigs/MMS_Pigs_N2O_Direct_Equations.xlf",
+                                    "sha256":  "73d1bf0865efc1ad44f67eac06be75b22a3103b87c5463dda85fb24d3ab8aa56"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Poultry/MMS_Poultry_AtmosphericDeposition_Equations.xlf",
+                                    "sha256":  "fdb6c4b8cfdb9b6118173cc792bdbca824d4c1df43de3d62547dd91971121f3e"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Poultry/MMS_Poultry_LeachingAndRunoff_Equations.xlf",
+                                    "sha256":  "0099a76ab22fb9c3bf2dc1381ff0d67fcc939fc6a634ef238c3003eeec9dea47"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Poultry/MMS_Poultry_ManureAppliedToSoils_Equations.xlf",
+                                    "sha256":  "42e1a6ed13c4c84d2bf3e2114ce0d171454d6686ef4d95608613ab8b6a66d6cb"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Poultry/MMS_Poultry_Methane_Equations.xlf",
+                                    "sha256":  "90af52a5e912a8a2265eff5f3db553a139617611fa9c514d076936d430e62a6a"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Poultry/MMS_Poultry_N2ODirect_Equations.xlf",
+                                    "sha256":  "ae81e12a93affc7a4da026b0c0f43a1362681f7f92f9c6c5c30f78747a0499a3"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Poultry/MMS_Poultry_Soil_AtmosphericDeposition_Equations.xlf",
+                                    "sha256":  "d3274170dc3798b877d3c3dbb3d8b662c15716970987f953d39e4691aba321df"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Poultry/MMS_Poultry_Soil_LeachingAndRunoff_Equations.xlf",
+                                    "sha256":  "4c9572562b19a3ff53fa51ee882d6a6c12ff65aaa028a8a5cd7418c4235b998a"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Poultry/MMS_Poultry_Soil_N2ODirect_Equations.xlf",
+                                    "sha256":  "fe56143f24b8f2b9bd6c1026466dc2cdef526babd4a1f04cc9f200d1ec9d2b8b"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Sheep/MMS_Sheep_Methane_Equations.xlf",
+                                    "sha256":  "2843b9c62c3446886f37d9b4db7d6cb0fb204330c73e6448f6af06d04b55176d"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Sheep/MMS_Sheep_Soil_AtmosphericDeposition.xlf",
+                                    "sha256":  "fa0e14f13b29b163422b9bd94420a04c999ee1e05162b3eac9bc8c196bce0f59"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Sheep/MMS_Sheep_Soil_LeachingAndRunoff.xlf",
+                                    "sha256":  "f36a081bd5a469a8a36efe7a200e8cfc825ceb9930910bd8518a7ea28499dcd3"
+                                },
+                                {
+                                    "path":  "Modules/ManureManagement/Sheep/MMS_Sheep_Soil_N2ODirect_Equations.xlf",
+                                    "sha256":  "22d5662e53c6ef2616f81fc54bebc2c3605092a4432213157900e3a2a4690a61"
+                                },
+                                {
+                                    "path":  "Modules/Refrigerants/Refrigerants_Equations.xlf",
+                                    "sha256":  "292f5483c46b7a8afea58b7c608c95b22e5d16feca26471d7ad49c1c52e5e778"
+                                },
+                                {
+                                    "path":  "Modules/Refrigerants/Refrigerants_InputFunctions.xlf",
+                                    "sha256":  "ebb262d92e08c0773824958fca5bfccb6713933542bee6a34036d4fbc680c83b"
+                                },
+                                {
+                                    "path":  "Modules/Refrigerants/Refrigerants_SourceData.xlf",
+                                    "sha256":  "d4061b42ecf97c08e926a0534c80849b984994265378a43b9c660a1338800318"
+                                },
+                                {
+                                    "path":  "Modules/RiceCultivation/RiceCultivation_Equations.xlf",
+                                    "sha256":  "c4bd911f97d847b2e9b0b58b8ceb5b422b5d9d33aa8cf3503287f8e20f9bad95"
+                                },
+                                {
+                                    "path":  "Modules/RiceCultivation/RiceCultivation_SourceData.xlf",
+                                    "sha256":  "59a6db03066dc8e443ef2a99f9c3492b3d80fa187a8ada4189fe05db5ec32380"
+                                },
+                                {
+                                    "path":  "Modules/Scope3/Scope3_Equations.xlf",
+                                    "sha256":  "788822c9f36174159cf48dca0bc2360a265b627decd6f3ddebd1341ed4bdad04"
+                                },
+                                {
+                                    "path":  "Modules/Scope3/Scope3_InputFunctions.xlf",
+                                    "sha256":  "edcf9a03eb90926d2b6db1daad5a0203afaee60878c585ea7d27e9b386e997d8"
+                                },
+                                {
+                                    "path":  "Modules/Scope3/Scope3_SourceData.xlf",
+                                    "sha256":  "8650d76271df951600440f6350e20f3df0c70cf5b655454e525d3229e14755f2"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_Cotton.xlf",
+                                    "sha256":  "be05fc13e0bb5b54b7913468122be8588fc29ae48738c596305621882c55cc0d"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_Dairy.xlf",
+                                    "sha256":  "be5a2a926a9699b5c4464c1465510631a37c4bfb2e20fac6d28beb83f14382a4"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_Feedlot.xlf",
+                                    "sha256":  "eb40da9694eee8f620eec8d30ce8ed86d7a765914b2869c4d0c1e128e781be1b"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_OtherLivestock.xlf",
+                                    "sha256":  "08790dd65200a230f0d75ca405f1f661ab272c69a60f5b38ff3e0983a30ca9c7"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_PastureBeef.xlf",
+                                    "sha256":  "b0519f8466bb1ae0b4b40627700c49b67fde96df826a1fd3ed9618fb1f634d80"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_Pigs.xlf",
+                                    "sha256":  "2ed60decc6a70028938e293204017b7c98af51fa014df999a721ebf06b530f20"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_Poultry.xlf",
+                                    "sha256":  "7835ead88c84d2486f9ec3f3363a7e76cddbdb81355a9b2d7ec977297c86d96c"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_Sheep.xlf",
+                                    "sha256":  "b55f0bfafcb262a3b4a54e9fbe2f83197946a19e792609864b13acd409795767"
+                                },
+                                {
+                                    "path":  "Modules/source-data/SourceData_SugarCane.xlf",
+                                    "sha256":  "f4cbc5aabca614f616b9911c19be285f1f84fde1059219cd7b33b1ff0aab75f9"
+                                },
+                                {
+                                    "path":  "Modules/SupplementaryCO2/SupplementaryCO2_Equations.xlf",
+                                    "sha256":  "30e520ed6a51028d79bd297c5f7562c9b6b5049a463f2f6356cf94ce4ab8775d"
+                                },
+                                {
+                                    "path":  "Modules/WasteSolid/WasteSolid_Equations.xlf",
+                                    "sha256":  "06a55dc2b26e6888d1f9bc9d177462634f35d33b3db20d4d10ca956e6f6fbbbc"
+                                },
+                                {
+                                    "path":  "Modules/WasteSolid/WasteSolid_InputFunctions.xlf",
+                                    "sha256":  "05e4517819338aa41f196fdbdf5dd28d8c6f4e7fc53bd1106b70e09217f6ac86"
+                                },
+                                {
+                                    "path":  "Modules/WasteSolid/WasteSolid_SourceData.xlf",
+                                    "sha256":  "210f90298eaed2d420cac865a33df0708eee4b97643ba519730d126167cade39"
+                                },
+                                {
+                                    "path":  "Modules/Wastewater/Wastewater_Methane_Equations.xlf",
+                                    "sha256":  "210c4b0469abe43ca10fa2c2a370ecf28ac2707e01a56c5195e88508d1b8eb75"
+                                },
+                                {
+                                    "path":  "Modules/Wastewater/Wastewater_N20_Equations.xlf",
+                                    "sha256":  "ecd634e232dba29d766e1a2db2a3a83dcbbad9f6d34720e7f4d2f117045505c7"
+                                },
+                                {
+                                    "path":  "Modules/Wastewater/Wastewater_SourceData.xlf",
+                                    "sha256":  "b0b844bef6400ee38a9614bbc149660ed7d1224259e03ffd640e0fe7a69a2a6b"
+                                },
+                                {
+                                    "path":  "Schemas/AgriculturalResidue.schema.json",
+                                    "sha256":  "34ee5802500d8b3d05982eceba05edf0e60f4b50b016394b8406c79e14dd345c"
+                                },
+                                {
+                                    "path":  "Schemas/Common.schema.json",
+                                    "sha256":  "ab6508161fe80c4e33ae3f052fdd6d50f531cb157a34f46df72ed3308d1d59a6"
+                                },
+                                {
+                                    "path":  "Schemas/Electricity_Scope2.schema.json",
+                                    "sha256":  "0523c002b85f022560c86e4f27f7664ed2c1944db5e8e4839d4da906a43e6bfa"
+                                },
+                                {
+                                    "path":  "Schemas/Enteric_BeefPasture.schema.json",
+                                    "sha256":  "114563e05f2aff3364d30fcdd90ee31daebd39d1501c21fd403432e184d90a18"
+                                },
+                                {
+                                    "path":  "Schemas/Enteric_Dairy.schema.json",
+                                    "sha256":  "3f300ee2ad1189820f99e56ff3577e1ca3213ad163e1c27ac790aadfe501c938"
+                                },
+                                {
+                                    "path":  "Schemas/Enteric_Feedlot.schema.json",
+                                    "sha256":  "ec050f7090e8bdf402a1a9ad183908f84ada60c269784f2fc3f8c171968b7148"
+                                },
+                                {
+                                    "path":  "Schemas/Enteric_OtherLivestock.schema.json",
+                                    "sha256":  "bec9ee37d39fd94805ac6bba6b821c492f7ddb31712632f0c14500a7a19880ea"
+                                },
+                                {
+                                    "path":  "Schemas/Enteric_Pigs.schema.json",
+                                    "sha256":  "f400183bec5761be141cc13b00709251e1a154768368cae24228949fd7c08886"
+                                },
+                                {
+                                    "path":  "Schemas/Enteric_Sheep.schema.json",
+                                    "sha256":  "631f464cb74ff62bc6ff041c7d993791563809d5793e0787e7515e6cd49a1801"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_CroppingCotton.schema.json",
+                                    "sha256":  "2a7ca6a0bdd02661094048f22f717c66fd41cbba2eee149457ec78ae0801142a"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_CroppingGrains.schema.json",
+                                    "sha256":  "9ad3b591b14ca2734e3fc10ae246f3397fc402f99cbd22c6653714e4266cc4d2"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_Dairy.schema.json",
+                                    "sha256":  "601f9307732900a63636d897e398e10c2f8e61e97c18ca7245f933062da0573c"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_Feedlot.schema.json",
+                                    "sha256":  "6d9422957f36d1475e901e892ee87505f2340443fe90113a6436ffd0a3816664"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_HorticulturePerennial.schema.json",
+                                    "sha256":  "1da16f93eb2573964d483068f7be70d96cdd36694d3d29c96156266b78ac6d67"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_PastureBeef.schema.json",
+                                    "sha256":  "9c8d85474607bf8b412a3d1ed322067dee44a7f267dc68dba17311cbe8085fed"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_Pigs.schema.json",
+                                    "sha256":  "623a56fe7b147f45b9133e7c95fa86e4007cf6048c8faf266395b4adc1ee2cf6"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_Poultry.schema.json",
+                                    "sha256":  "d6ea361a223573f27f9e254e32e7307d8a1c2fd3abeb16d7efd32da2e2f43410"
+                                },
+                                {
+                                    "path":  "Schemas/Enterprise_Sheep.schema.json",
+                                    "sha256":  "2e6d7489722c79c7f8fa6a9d67a2ab87284b63bfa6f7f12ba67edf9cccac8702"
+                                },
+                                {
+                                    "path":  "Schemas/Fertiliser.schema.json",
+                                    "sha256":  "0f2b470849435c95a5fa608078694492b0add6521cdd1a38a9e41ff5f3c2610b"
+                                },
+                                {
+                                    "path":  "Schemas/Fuel.schema.json",
+                                    "sha256":  "3b1c8e5d0edcd356d4c93ea8eaa7c38f8ac16958e23dc68ca48b5bda1f5cf083"
+                                },
+                                {
+                                    "path":  "Schemas/LULUCF.schema.json",
+                                    "sha256":  "e0174246025d19ba71b9c50f048417affc69d16e2bbb53c1944662c9ff0fb84b"
+                                },
+                                {
+                                    "path":  "Schemas/ManureManagement_BeefPasture.schema.json",
+                                    "sha256":  "21f0dfa7ce5069672132657162660dc5dc218ae61d72f3dc155d68042d37363f"
+                                },
+                                {
+                                    "path":  "Schemas/ManureManagement_Dairy.schema.json",
+                                    "sha256":  "bbbbc635270c6fb8f7919299a45bdba0a4912526d6cbf99c96679c8fdb0640cb"
+                                },
+                                {
+                                    "path":  "Schemas/ManureManagement_Feedlot.schema.json",
+                                    "sha256":  "938652d38fb829dc68de64d32be61955bf0f2b1ed1cc3aafacc009c7860610d9"
+                                },
+                                {
+                                    "path":  "Schemas/ManureManagement_OtherLivestock.schema.json",
+                                    "sha256":  "b41747cf6311a85902bd03d87a026e92393650049ac3b86433219e8ec7b98c5a"
+                                },
+                                {
+                                    "path":  "Schemas/ManureManagement_Pigs.schema.json",
+                                    "sha256":  "a3ef067cf2f8d4d2ed7302eaea3a537a1dcc0530f720bddffa581d2536fa660f"
+                                },
+                                {
+                                    "path":  "Schemas/ManureManagement_Poultry.schema.json",
+                                    "sha256":  "b4079e45ed23e6f53866cffd84013b69ab5c32f4952f32a6b7efb12686eedcc2"
+                                },
+                                {
+                                    "path":  "Schemas/ManureManagement_Sheep.schema.json",
+                                    "sha256":  "202c36eb93fafe1e94dddd58981c2749d0b768cac5993dcd25bbd1d80f17e39b"
+                                },
+                                {
+                                    "path":  "Schemas/README.md",
+                                    "sha256":  "1b36f3002b6638ee20e02a51a5cdf7d2cb3fa29c595024968808094d9696ecbe"
+                                },
+                                {
+                                    "path":  "Schemas/Refrigerants.schema.json",
+                                    "sha256":  "8243d61b0c48045fbd4f378c4ae5c5c4ac0164cd8610d6add45026632461e3af"
+                                },
+                                {
+                                    "path":  "Schemas/renames.json",
+                                    "sha256":  "def9d296c88e26b447ebdd71f270ef09cc115e727ca013ec687ec148783eb7fa"
+                                },
+                                {
+                                    "path":  "Schemas/Results/AgriculturalResidue.results.schema.json",
+                                    "sha256":  "41ff4d9793b938f36b3413fba227ab670bd9260e7e0db9c22ee92d290472348d"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Electricity_Scope2.results.schema.json",
+                                    "sha256":  "6d908b493843ec812f340f79d9706a425a3a2424160eddf2c5e11df8df5ef4bf"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enteric_BeefPasture.results.schema.json",
+                                    "sha256":  "38c7620ce4ed7ad5705993b9316211e593f4ad7883af3d81d5d23d8219790547"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enteric_Dairy.results.schema.json",
+                                    "sha256":  "d332353f942d241c6e2dc1c88e0e7cb84260143e7c0e88da2bc957d0f4a2a722"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enteric_Feedlot.results.schema.json",
+                                    "sha256":  "3af8d27ab846b754442066dc83f62bee105f52c1e3d6112054ee453abf4769f3"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enteric_Pigs.results.schema.json",
+                                    "sha256":  "282cbe1088fe50070648f593e9da8c037deaa907671d17494faa29cb2da75093"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enteric_Sheep.results.schema.json",
+                                    "sha256":  "f6fbb7118444c08f906423cbe5d762d14d281aede619ed764de729d7fe50941c"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enterprise_CroppingCotton.results.schema.json",
+                                    "sha256":  "c42cea06b959d285d92aa0d1bc4931d2dec79342294a2e76c393b82c12363e09"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enterprise_CroppingGrains.results.schema.json",
+                                    "sha256":  "02b8ccd2dca3fa6da8df15f06ec71f0f0aaae0aff5952838efeb5a02a767e514"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enterprise_Dairy.results.schema.json",
+                                    "sha256":  "f5ab63f062a962d65e0a18af4825154bef57f89f0640210cc6eda44db8a265fc"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enterprise_Feedlot.results.schema.json",
+                                    "sha256":  "5afb1b4f9a0945f5a729863363fab63a86f30bf8ddc797e86a0d3bb456e88aa6"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enterprise_PastureBeef.results.schema.json",
+                                    "sha256":  "a54a49c6396e0a432159a017a0228e0256807047e81f65841dd5f717fdec6dea"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enterprise_Pigs.results.schema.json",
+                                    "sha256":  "4eb4212f48c4804c6dd938d5c38eb52b4816ee347223b68e77a7201635d6b2ba"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enterprise_Poultry.results.schema.json",
+                                    "sha256":  "4d702421420138545ab1210ae6351b7818da1b63855c9a9a468988a468723bf5"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Enterprise_Sheep.results.schema.json",
+                                    "sha256":  "d96ab125752d8b5d63cdbb87a958d1f96e0eae248f460c4e528cf8ae45015760"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Fertiliser.results.schema.json",
+                                    "sha256":  "9db078d230a8f5b9e06f946c465dc98676551998e1bc7d775f1be2b3ce733552"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Fuel.results.schema.json",
+                                    "sha256":  "7281a4b803209649c3886b8d7623f206d9e89418a816394ee3ba63c68733f6a1"
+                                },
+                                {
+                                    "path":  "Schemas/Results/LULUCF.results.schema.json",
+                                    "sha256":  "2a73143bba40258029e5f3fa0343c30734a26717f86e061f441a2ba32bacd28d"
+                                },
+                                {
+                                    "path":  "Schemas/Results/ManureManagement_BeefPasture.results.schema.json",
+                                    "sha256":  "7e8440ca7736b5648f52434b5e7cb9cc40cde28799bdc2613d7af3a6331a8299"
+                                },
+                                {
+                                    "path":  "Schemas/Results/ManureManagement_Dairy.results.schema.json",
+                                    "sha256":  "b9c45ae3bd8e0a1b95b27a52089d30e28831823e721dca18acaac038be01c480"
+                                },
+                                {
+                                    "path":  "Schemas/Results/ManureManagement_Feedlot.results.schema.json",
+                                    "sha256":  "e77122d22b6a295e7c8355a195813daafd485d1ce1d324b81e277fd5ec74d5d6"
+                                },
+                                {
+                                    "path":  "Schemas/Results/ManureManagement_Pigs.results.schema.json",
+                                    "sha256":  "01b89e30790059328ecf9a0179ac9c49795fc319b32897dd59dbda6720a06c7c"
+                                },
+                                {
+                                    "path":  "Schemas/Results/ManureManagement_Poultry.results.schema.json",
+                                    "sha256":  "02bf1216848f3fc6ebfd24e6fef214a554dd0ac1f107c119c6fa01015ce4a8b4"
+                                },
+                                {
+                                    "path":  "Schemas/Results/ManureManagement_Sheep.results.schema.json",
+                                    "sha256":  "610be158a913e049f53593b14f74bde2dece2b68fbe68ca98fa6a1ddc59ac5d9"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Refrigerants.results.schema.json",
+                                    "sha256":  "2fc26b6b459b563fd43cd9616519f890055af173bc9a40c0bebde82a8c490516"
+                                },
+                                {
+                                    "path":  "Schemas/Results/RiceCultivation.results.schema.json",
+                                    "sha256":  "0e79aced1166f1eb059937cf07c5e19aa322ed8d40abe82bdb0d3c0e3ab09a6b"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Scope3.results.schema.json",
+                                    "sha256":  "69df76ae8174f1b3322410f361fa81d14ca7a9758c5b057a89b7cdf19a05f2da"
+                                },
+                                {
+                                    "path":  "Schemas/Results/SolidWaste.results.schema.json",
+                                    "sha256":  "340721569713f77eb85698c87ad5f967f59e40a30e40358dfdf4e3ddbe0efc3c"
+                                },
+                                {
+                                    "path":  "Schemas/Results/SupplementaryCO2.results.schema.json",
+                                    "sha256":  "3e4ca7cf2eda97ac05c6a25f760c8ae16735aca4bd56d47f14576104aacc9984"
+                                },
+                                {
+                                    "path":  "Schemas/Results/Wastewater.results.schema.json",
+                                    "sha256":  "5a97b0d3bb29e37c7b403882f95a6f93144c321e2171720d6a02f6e4389f0cac"
+                                },
+                                {
+                                    "path":  "Schemas/RiceCultivation.schema.json",
+                                    "sha256":  "2364ef2856aeb8d95f933fbc9df2ee733eb3ab8f8310a8461a13898a13c6a79b"
+                                },
+                                {
+                                    "path":  "Schemas/Scope3.schema.json",
+                                    "sha256":  "ce2f35b12bd9e969eb00bbfeeed5bb8b33ac8c9e2e3cb6fb4247778edafa8b66"
+                                },
+                                {
+                                    "path":  "Schemas/SolidWaste.schema.json",
+                                    "sha256":  "187c04bdff5d302d995a8d9cf151b51425895defd60c2147afcf9fbb0fe4c146"
+                                },
+                                {
+                                    "path":  "Schemas/SupplementaryCO2.schema.json",
+                                    "sha256":  "1769cbc1e2c4a8c32e47d8b78dad46b05ea804d78ea5970c9ec3f528138b2bde"
+                                },
+                                {
+                                    "path":  "Schemas/trace/AgriculturalResidue.json",
+                                    "sha256":  "a4f82abf7ba071ec1ffb0d87c5ad8ad255e3cb34ede9aa006161998f3cf9b672"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Electricity_Scope2.json",
+                                    "sha256":  "b9b00eee55f31b9491ab444d35f4bd1a54573a7d065a04457647a2cc01215c12"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Enteric_BeefPasture.json",
+                                    "sha256":  "1fe7e7ba7802e090b6c53ffcc224e015af61eee6af7daf25d8317944ee2aac01"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Enteric_Dairy.json",
+                                    "sha256":  "7f31fcec1c77337e817cbfd6342f8763c9d4b0837d3bb40351cfa7222a06cadb"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Enteric_Feedlot.json",
+                                    "sha256":  "4a9d43b685ef3b483029bde78a068ade800e6899eeff014caf1611f65eb71fe5"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Enteric_OtherLivestock.json",
+                                    "sha256":  "65932f5c26256283507004dff1752f577cf9a1cb84b9cb9e57f064d1643c7c19"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Enteric_Pigs.json",
+                                    "sha256":  "a145c7d16c552a58af999b8e64d70eeffb25848df6ea80fc9ed36b03b65599f4"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Enteric_Sheep.json",
+                                    "sha256":  "be80411959d526cab1441403d4ed6abe7b2f307bf1574098d32c8ab61f77bdbc"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Fertiliser.json",
+                                    "sha256":  "0ae9cef3424fbfe06d53b4628ce9c4771ee6b572a4d381ad2771e0fe9432aec8"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Fuel.json",
+                                    "sha256":  "1ca1d6b5310c68eb0669d288b5107a6f82aa4a282cead67d0193c7a41601e5e7"
+                                },
+                                {
+                                    "path":  "Schemas/trace/LULUCF.json",
+                                    "sha256":  "5b10dc966f9f63b43e2a67623f252d95a9c7ce089e80613af88935d98ea79160"
+                                },
+                                {
+                                    "path":  "Schemas/trace/ManureManagement_Dairy.json",
+                                    "sha256":  "6aab882cc46a9b493f9602412f579660bb8f35f0f062ff05cfcef2bf5acf446d"
+                                },
+                                {
+                                    "path":  "Schemas/trace/ManureManagement_Feedlot.json",
+                                    "sha256":  "b50c01af4215b4c49ffa7e4dd41de5fdd88e2e3efb3a6825c6b2b592f974f08f"
+                                },
+                                {
+                                    "path":  "Schemas/trace/ManureManagement_OtherLivestock.json",
+                                    "sha256":  "0d606993b25f2641a608828d412cb3fb838d594022d37b873d6dc7b8a9d5190f"
+                                },
+                                {
+                                    "path":  "Schemas/trace/ManureManagement_Pigs.json",
+                                    "sha256":  "97f018170d92028edc5772cd4a428de6b0fd84a2ec76aa5e8df3888614583c35"
+                                },
+                                {
+                                    "path":  "Schemas/trace/ManureManagement_Poultry.json",
+                                    "sha256":  "cc444066c9e89256c0b30ae4649103506aa506c3f8e48cb8a06a6bd221117fa6"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Refrigerants.json",
+                                    "sha256":  "6a51b767f5f4ef4b0e9c649f63c87378511363ccc42b8b91a5bcd184c948c73e"
+                                },
+                                {
+                                    "path":  "Schemas/trace/RiceCultivation.json",
+                                    "sha256":  "25330dbf92549141016d054e71865c7a71bbd2bd1440b06c7bcf64e381c1023d"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Scope3.json",
+                                    "sha256":  "4d8364036b0fadae1640f9771472ec87566dbce0bab54ab2195d5dd1f742fc96"
+                                },
+                                {
+                                    "path":  "Schemas/trace/SolidWaste.json",
+                                    "sha256":  "465d7d1789f4c26689e5a5869a0f799f83c963c34109b57626279a30758336c1"
+                                },
+                                {
+                                    "path":  "Schemas/trace/SupplementaryCO2.json",
+                                    "sha256":  "25d36618bbbd4aaa36684aca8c971c4936bf6089e593b710e70d87575732f8cd"
+                                },
+                                {
+                                    "path":  "Schemas/trace/Wastewater.json",
+                                    "sha256":  "5eb267c001d90fab57849a73ca99c4cdda60dfbe852354ed2f1b506b68bf9406"
+                                },
+                                {
+                                    "path":  "Schemas/Wastewater.schema.json",
+                                    "sha256":  "64565bd0a68f0108ac2cfe1014060575716b7deb1f33b7068d7af2a4469b7bf9"
+                                },
+                                {
+                                    "path":  "Test/AgResidue/TestInput_AgResidue.json",
+                                    "sha256":  "1da2ec2d1877bf6902b1e276070e202a11519afd310561f073467688f96246c8"
+                                },
+                                {
+                                    "path":  "Test/AgResidue/TestResults_AgResidue.json",
+                                    "sha256":  "182f7ecf58fd716c0eb488b4a332d7be6f795ea495e8bd27153fa567b80f1842"
+                                },
+                                {
+                                    "path":  "Test/Electricity/TestInput_Electricity.json",
+                                    "sha256":  "9c3adf114ece8466ce9a187f9d6bb16371de9dd4ba182704a679599154b75fc0"
+                                },
+                                {
+                                    "path":  "Test/Electricity/TestResults_Electricity.json",
+                                    "sha256":  "450c2566fddc8f26dfe4c0a3e73d553abd0c37ffc6b06768c0ecca29918b47ce"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/00-default-scenario.json",
+                                    "sha256":  "c32b8771ad1c4272e0c38cc79880fe2078589be1b82f27d72044d3e7aeb70d72"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/01-niralignment-3-3-entericmethane-dairy-01.json",
+                                    "sha256":  "c7d58b1cb1d2de29fd7f74e911ac2d5fab9feb7a7ec955a1cf9a76e6dc2a5117"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/02-niralignment-3-3-entericmethane-dairy-02.json",
+                                    "sha256":  "b83b94265ee83c1baf9628ba0065f9727f1119d22c842a9b93b2fea4d297f9be"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/03-niralignment-3-3-entericmethane-dairy-03.json",
+                                    "sha256":  "5a7051ea9c676757644d0db263d387e17f87db7ceeda326eed67c17c85f32b6c"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/04-niralignment-3-3-entericmethane-dairy-04.json",
+                                    "sha256":  "15667928b34a14938d3a9916c1a2f356658b272f78164eeeed78a3af7f17642b"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/05-niralignment-3-3-entericmethane-dairy-05.json",
+                                    "sha256":  "f5e5e6fddd3afbe1f61d0d81978a3e7722c420c1d57945fe95220b04c1e35bcf"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/06-niralignment-3-3-entericmethane-dairy-06.json",
+                                    "sha256":  "d67ec707d7efb29b72d1f0d7e05929dd50b3528459785c1903a3b333fc25f6c6"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/07-niralignment-3-3-entericmethane-dairy-07.json",
+                                    "sha256":  "9a54b3f701225188d0798efac63fdf6863cae8a32caf5858af32ce4012c1869e"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/scenarios/08-niralignment-3-3-entericmethane-dairy-08.json",
+                                    "sha256":  "25f69dec426532c6df7eac10bd4877f9f141201c0cbc8d101a069eeb3792c2e6"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/TestInput_EntericMethane_Dairy.json",
+                                    "sha256":  "9ccc982f4b8950e22727cd68708a73403329ac66543570ab86a9f980b096dd86"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Dairy/TestResults_EntericMethane_Dairy.json",
+                                    "sha256":  "6004c7e0ac96f51fafc1d6c28a1a8f37ad11800cbd0dc0de2bd9b613b860f25a"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Feedlot/scenarios/00-default-scenario.json",
+                                    "sha256":  "ebc9c123646bb4b60ce5254e93379e7cca0b62f9b6cec15a4e8e1db20ac5b186"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Feedlot/scenarios/01-niralignment-3-1-entericmethane-feedlot-01.json",
+                                    "sha256":  "b473ee5afd38f9ce940dcde68e7c756daab4fc9c31416c54246764f1a80324f1"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Feedlot/scenarios/02-niralignment-3-1-entericmethane-feedlot-02.json",
+                                    "sha256":  "4b7473905bdfa98b6d0c210e37014c0e8d42a58fa6df7a9c067e67ba0ff18b1f"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Feedlot/scenarios/03-niralignment-3-1-entericmethane-feedlot-03.json",
+                                    "sha256":  "bafa05d95c9f8d22945a60a1be9c3796c0914fad485da921638e9cadf055ba04"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Feedlot/scenarios/04-niralignment-3-1-entericmethane-feedlot-04.json",
+                                    "sha256":  "8ee2169444d308e191a9a90b02e152f2bd89c4885cc5116210e0c919eeb6e939"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Feedlot/TestInput_EntericMethane_Feedlot.json",
+                                    "sha256":  "2f332bf226ea9f42bfbc08af3e6c9f219509d814b1a363064efec4a706c2ead3"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Feedlot/TestResults_EntericMethane_Feedlot.json",
+                                    "sha256":  "d1c3f3883c50549737ac5b6272bddec5ad7300bd9c1bc47226fea6f733d25584"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/scenarios/00-default-scenario.json",
+                                    "sha256":  "4748eceef62a0c59530e9999a0157a0085ac943d55e433863cfde11ce01aac70"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/scenarios/01-niralignment-3-2-entericmethane-pasturebeef-01.json",
+                                    "sha256":  "cb8437426ccccb3eb65ee1a104c6e8dfc764d3f0ddece5316c2fc0cfde30f765"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/scenarios/02-niralignment-3-2-entericmethane-pasturebeef-02.json",
+                                    "sha256":  "ef4f218662d0f2400d74ebe6b9c2a48bb6f94c1a994ff5beb8c8fadbccdc96ba"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/scenarios/03-niralignment-3-2-entericmethane-pasturebeef-03.json",
+                                    "sha256":  "72a7f3bf6944ce19b2054673a45e0ebbf66c98d7979486e9f43ab6f9233e20f5"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/scenarios/04-niralignment-3-2-entericmethane-pasturebeef-04.json",
+                                    "sha256":  "d0b20c4e97006b9b9e0dbe06b6d16f8033497cf1b27bc8dbc688a0ea4afea085"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/scenarios/05-niralignment-3-2-entericmethane-pasturebeef-05.json",
+                                    "sha256":  "d879c8cb9d92fc2f0afd4b4f6d22e611184ee3ac66edcb3ce13b4a794e1fba2f"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/scenarios/06-niralignment-3-2-entericmethane-pasturebeef-06.json",
+                                    "sha256":  "636bf373c5f4161ca97004b40851f527a1cfeaa7e76bf3330ed444d734592c39"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/scenarios/07-niralignment-3-2-entericmethane-pasturebeef-07.json",
+                                    "sha256":  "32f678d3fe729cd9eaec615d6f5071766d2252b6add6281842a389215db49e2f"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/TestInput_EntericMethane_PastureBeef.json",
+                                    "sha256":  "de315a2f59a784d950f331a967d8b22a3b679fc92c6d76dbad13c77c69ad908f"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/PastureBeef/TestResults_EntericMethane_PastureBeef.json",
+                                    "sha256":  "7cbc7a937cd89ec00c3f5e8210d30812856e06020bc7428da6b03c4b36e37e42"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Pigs/scenarios/00-default-scenario.json",
+                                    "sha256":  "ec633938363b6241bf817596590c2b97605dc68b99c4f563001655c9b6a74704"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Pigs/scenarios/01-niralignment-3-5-entericmethane-pigs-01.json",
+                                    "sha256":  "efd241dbd21cc94bb1e3d92c488a3139a5b23ef997d612a1dbc0089a33750242"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Pigs/scenarios/02-niralignment-3-5-entericmethane-pigs-02.json",
+                                    "sha256":  "2bbc34488fbc7696f2d1e8debdd81eb5b4d7839f4da79f5bf916432071a780a7"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Pigs/scenarios/03-niralignment-3-5-entericmethane-pigs-03.json",
+                                    "sha256":  "3dcc4a63e93bb729537ba4ef9ebc6ec4a438d9edf8b906c51ddbc877ada169c4"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Pigs/scenarios/04-niralignment-3-5-entericmethane-pigs-04.json",
+                                    "sha256":  "ae61ed67b746cf7ee36c3598371c3f9099936ba96d6a173ce072e1be00c7daca"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Pigs/TestInput_EntericMethane_Pigs.json",
+                                    "sha256":  "fcb0b53dd78cb3a02a92f8bcf8f96fc972a93b95149cb39a8641b02bc08b1d35"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Pigs/TestResults_EntericMethane_Pigs.json",
+                                    "sha256":  "836999532ab5ea1426958a1fb4e78f39e260c80cacc40cf991b1ef31066309fc"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/00-default-scenario.json",
+                                    "sha256":  "da8d3cafc0392ca916ecd8266ebbafdb53a52354be0a8fb4a42c1e5f2f5ad9b8"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/01-niralignment-3-4-entericmethane-sheep-01.json",
+                                    "sha256":  "f4607152e691d7fd1717a904e9e8e85fe08071e51a9f9d958a911d5449f7afa9"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/02-niralignment-3-4-entericmethane-sheep-02.json",
+                                    "sha256":  "a53818703bc7ef007b5576cd65aeba05bf86d260c55356f1349cbb80f094b069"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/03-niralignment-3-4-entericmethane-sheep-03.json",
+                                    "sha256":  "071f56c45b29d1be372d9c0ecd08c2e47097f47ba6d5b131ae7a49b10a45de75"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/04-niralignment-3-4-entericmethane-sheep-04.json",
+                                    "sha256":  "9e9fc6c22b0133da0a05d63fb364783f32f87e583ab2fd57320054762b794fdf"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/05-niralignment-3-4-entericmethane-sheep-05.json",
+                                    "sha256":  "5aac4fb127a905a164872578dbb41603733ddaf095dfc6706df123b59480cdf9"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/06-niralignment-3-4-entericmethane-sheep-06.json",
+                                    "sha256":  "28f3ec05e8ce3535ac52c5cea3cf8e840ef03b9cfcc1de41199dbafb7140631b"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/07-niralignment-3-4-entericmethane-sheep-07.json",
+                                    "sha256":  "2ec16132235d5e1b6d9606924f7ec39b62915bf1c86dbd792e3d88aa82ecb029"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/scenarios/08-niralignment-3-4-entericmethane-sheep-08.json",
+                                    "sha256":  "d521d0f35981773033c2d4cbf1cf6a76262ba75b1ab5de4fd7300049f85988b6"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/TestInput_EntericMethane_Sheep.json",
+                                    "sha256":  "f2f614e1cc42ffa1e6a143f91866f0efcb8e1d0553dc7a053ece6c7ca06fadc1"
+                                },
+                                {
+                                    "path":  "Test/EntericMethane/Sheep/TestResults_EntericMethane_Sheep.json",
+                                    "sha256":  "2541f7228ea3881e5234e1b0b617ff7cae6f445cc9feac41899b4bdd13dedf21"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/CroppingCotton/Scenario_Enterprise_CroppingCotton.md",
+                                    "sha256":  "4b8890909ba9de13a7d73d17a56ee05fbf3aab0a95d26c01bc9cdf1256b154e7"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/CroppingCotton/TestInput_Enterprise_CroppingCotton.json",
+                                    "sha256":  "4fc8a119c47625dcfa14689a832348cbf6e2a73f962fb140d031f9999af83a58"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/CroppingCotton/TestResults_Enterprise_CroppingCotton.json",
+                                    "sha256":  "bb3a24ec4cc37fde3560bc26644f7ab05c9c8b1d9ce250fa94e4df8948460ac2"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/CroppingGrains/Scenario_Enterprise_CroppingGrains.md",
+                                    "sha256":  "bb9a9753238f62e9b545a0bce3ca33b8e81be9c172bf4093853ded6979b5b0d6"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/CroppingGrains/TestInput_Enterprise_CroppingGrains.json",
+                                    "sha256":  "aac08da8031871c9a73124b70f9f3bc0ce4f89b7fe44ff818f0c82045fbe33f1"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/CroppingGrains/TestResults_Enterprise_CroppingGrains.json",
+                                    "sha256":  "e59e45df83021f45c4a843cf09b55b1f1c17087a7b386818cc033bd25ea6b12c"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Dairy/Scenario_Enterprise_Dairy.md",
+                                    "sha256":  "56c58976c5142b9dad7d2c38ae487790acde1490d7fb70d0e0272f8d7f20cf2e"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Dairy/TestInput_Enterprise_Dairy.json",
+                                    "sha256":  "f8b82c15d4ef14cb4377197c84e9c92ec2308662230e5cf3b08c7922ce869aad"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Dairy/TestResults_Enterprise_Dairy.json",
+                                    "sha256":  "f0adf50208d635294cd73c2d033c99e0b3a003bf2d69b2f3e8d3af8800d9eb7d"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Feedlot/Scenario_Enterprise_Feedlot.md",
+                                    "sha256":  "96f04247fd9669d3a7293c763bc4adac89594a070cf92fcaad908d0c396497f6"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Feedlot/TestInput_Enterprise_Feedlot.json",
+                                    "sha256":  "8dc9b28aa7d5bc9ca486373e718d9feb4156658e34cdf85b26bae5bedb421a4d"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Feedlot/TestResults_Enterprise_Feedlot.json",
+                                    "sha256":  "79cb693ad1cd6054c93f01a98c0fa1b480a4fb4f6ef2bc69576ade0bcadd9555"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/PastureBeef/Scenario_Enterprise_PastureBeef.md",
+                                    "sha256":  "078b8c20423258b50783dbdca56878f78fe836418f2f20ace15c2e948dc96aa2"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/PastureBeef/Scenario_Enterprise_PastureBeef_Northern.md",
+                                    "sha256":  "e651dee040320467ccf0b8706861925afae9898a598c6990e88c1f60d1c4ffe2"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/PastureBeef/scenarios/00-southern.json",
+                                    "sha256":  "a758f179d14b29f921fb0ef5e7540fb82737356bf79f01796a41b5884d6d4fa3"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/PastureBeef/scenarios/01-northern.json",
+                                    "sha256":  "b004f1dea12dbea80513151b93e8d79b4f555f2944693141b6e6e2c5c211b807"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/PastureBeef/TestInput_Enterprise_PastureBeef.json",
+                                    "sha256":  "30235fd924177cf10f9eaa66ebdfb8fd21b60ffbe0013bde3433b4707f06cf73"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/PastureBeef/TestResults_Enterprise_PastureBeef.json",
+                                    "sha256":  "117d66cd264b8cc110d89eccfad3543fe89efc8d3e02710486bba9677ceccba7"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Pigs/Scenario_Enterprise_Pigs.md",
+                                    "sha256":  "e4144213910fb189ab625213c6d9a7f7a725da79fa8ce4684bd6951261d177e0"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Pigs/TestInput_Enterprise_Pigs.json",
+                                    "sha256":  "a8915f979e5e79c617280bbabebea73328e7b5a8736ff5fa08521c65ffada573"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Pigs/TestResults_Enterprise_Pigs.json",
+                                    "sha256":  "7449a4770c818e865a0fcd92c63b07520aa88d24e1f13c344248bf01a2bebb7e"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Poultry/Scenario_Enterprise_Poultry.md",
+                                    "sha256":  "cc5e16d17735e125f3e542c14b27b45554bc0c44bf90917253b28b73684cf241"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Poultry/TestInput_Enterprise_Poultry.json",
+                                    "sha256":  "4b6a32c0abf36241ff21ac096f5475d2d48b5ce6bc8c9955875d9e966749bf44"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Poultry/TestResults_Enterprise_Poultry.json",
+                                    "sha256":  "d508bef8fab594e0ffe2c61e76f3f02eb452a052d5f682127baf21f9818eb2da"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/README.md",
+                                    "sha256":  "40151779638f9d1c1f591c236c06d3d9a8838b693b2647024c7c8199d8b7db10"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Sheep/Scenario_Enterprise_Sheep.md",
+                                    "sha256":  "9a6b85ffb0907a742470d56bd08fc5376f944372a3864c339f5b94bb7187e1eb"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Sheep/TestInput_Enterprise_Sheep.json",
+                                    "sha256":  "ebff29ae378ad03add99e05d7b6684ec314ff2ebde17075e82dbb1a6a240c2ef"
+                                },
+                                {
+                                    "path":  "Test/Enterprises/Sheep/TestResults_Enterprise_Sheep.json",
+                                    "sha256":  "cab1383fdefc37fee06198fc45d003924a9a9c30fa84b521f79ef6121a8bef68"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/00b-fertiliser-emptydefault.json",
+                                    "sha256":  "f9f170c649054da663b766dc8fa5df48f70b8dc00d925476080ae929ff6afd50"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/00-default.json",
+                                    "sha256":  "c1df3c6ea07850e2df84906839ae67334bd5d6135d59907bcd9e928767f61cb9"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/01-niralignment-5-fertiliser-01.json",
+                                    "sha256":  "1f39524ec8da81a658584bc9c5acd3fad20b0b355a585b992a98cfd079db0ede"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/02-niralignment-5-fertiliser-02.json",
+                                    "sha256":  "b3a57ec4b27826674f28ff5aedc324b5c40b67c7d5f954a6c10ef0dbac6995ce"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/03-niralignment-5-fertiliser-03.json",
+                                    "sha256":  "323375e6fda59f848944f94b76096690c4a87b55debf4fa8af7f9e1f5e0b40dd"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/04-niralignment-5-fertiliser-04.json",
+                                    "sha256":  "e9eff471f37bc632f2fb5534da3877cecb862dfc3f81c3296c7a0781cd31c73e"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/05-niralignment-5-fertiliser-05.json",
+                                    "sha256":  "fba1dba3d71b68cf9bc9b307bc5e11a30284d0fdfff5e2045546e92f69310f7c"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/06-niralignment-5-fertiliser-06.json",
+                                    "sha256":  "75f10771d8bc46b7c7cbc87ab817ed050bbd573e8ae0f6307296299934850f5f"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/07-niralignment-5-fertiliser-07.json",
+                                    "sha256":  "3da5edd1bd681cfa7a57288fe185e036d9bf981e2e776a4e7bed358ebdd7a5d4"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/08-niralignment-5-fertiliser-08.json",
+                                    "sha256":  "88254ffc66cb3caa1ce51863041ee6a3393ebc03d1c4ae318546a77280a45783"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/09-niralignment-5-fertiliser-09.json",
+                                    "sha256":  "89c773e64dbc868410da56011e7f526297722fa5419f9398d20b6255167fe2ff"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/10-niralignment-5-fertiliser-10.json",
+                                    "sha256":  "73eee855d893705399e225ddfe66019e8369cfb50e4db681a8c85caa018a3f11"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/11-niralignment-5-fertiliser-11.json",
+                                    "sha256":  "6492dd13036968ccdd4a427d9cd2f569bf7717cc0b92ed4d820318539d48b1cd"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/12-niralignment-5-fertiliser-12.json",
+                                    "sha256":  "11da5e13d7e9d3596b6d7dcf3390a73f7f10f5bbcac21b4ba065edbce9470e88"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/13-niralignment-5-fertiliser-13.json",
+                                    "sha256":  "1c73e3d5ba6939b1ab75b9bf5d2ef76d5d29da0a7cfa7e5eb7b402efdf1d14d6"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/14-niralignment-5-fertiliser-14.json",
+                                    "sha256":  "afbeef2698cac054ddcd267da3f5f1a345f21b12e286e082af33ef408851f128"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/16-niralignment-5-fertiliser-15.json",
+                                    "sha256":  "b54449512ec801a9f09213db97e70489a4407255836048973409c0254572c144"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/17-niralignment-5-fertiliser-16.json",
+                                    "sha256":  "cf8440d2a538dbb505a5db3d73ecf2c166b7de283dcf02eb7a3c83fa1a559b70"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/18-niralignment-5-fertiliser-17.json",
+                                    "sha256":  "425f7880951d8e54688fbea79199a9925bc05ad20d98b0d93aab5bb6424d8207"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/19-niralignment-5-fertiliser-18.json",
+                                    "sha256":  "caaf2ca09a429638767be736668d68e50450d4144605c99f807911eafa39207f"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/20-niralignment-5-fertiliser-19.json",
+                                    "sha256":  "3f01bcb347e27427173f7844559c07c885a7092e4e5ec6e2ccc80879daa08353"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/21-niralignment-5-fertiliser-20.json",
+                                    "sha256":  "111d5f7431aa4387d4cb1e960f227bedd0b40bc382656c4065f2e6a80dd44dd8"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/22-niralignment-5-fertiliser-21.json",
+                                    "sha256":  "efc349dfb2ba89282153dcb5132295431fd122b504d997e29658cb88ba619334"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/23-niralignment-5-fertiliser-22.json",
+                                    "sha256":  "6ab9ee3ab7279ccb6eadc45f9ab94d54c821e036dfdae33f5fb77e22dccefc46"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/24-niralignment-5-fertiliser-23.json",
+                                    "sha256":  "b0f9f613b7081776957a83d8537a6b7addde7d6f5e5c8c5609a426d32942e46a"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/25-niralignment-5-fertiliser-24.json",
+                                    "sha256":  "799c4ac15676c800d7ca3f416ea689a38feceb233b0e3556130485a6dcc279e3"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/scenarios/26-niralignment-5-fertiliser-25.json",
+                                    "sha256":  "ed9058496cf60240a48025fcf0d5b8aebb69a110803e13eb13e5323856897783"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/TestInput_Fertiliser.json",
+                                    "sha256":  "f2672801585941b5efa5c7a015fd852d5d39bf0a48733a48ec3f99079b2f5096"
+                                },
+                                {
+                                    "path":  "Test/Fertiliser/TestResults_Fertiliser.json",
+                                    "sha256":  "7a89d45944bbfad7ab56ce4bb9eb07bb160172ac8d0dd31817a0380cf98bd2f4"
+                                },
+                                {
+                                    "path":  "Test/Fuel/scenarios/00-default-scenario.json",
+                                    "sha256":  "d15ab3a0766dba86acce4559a15f5a8cd3354dd18dbc58e6d183e5aac17795f7"
+                                },
+                                {
+                                    "path":  "Test/Fuel/scenarios/01-natural-gas-non-metro.json",
+                                    "sha256":  "82621c906c3abce55d7006cec4b0ebc1ab03a4b9e928d322475d1df531cbe1a0"
+                                },
+                                {
+                                    "path":  "Test/Fuel/scenarios/02-natural-gas-metro.json",
+                                    "sha256":  "22b406b7f8181a921ed2e55b4bb11a03e99b971b83d97e35edd50b3626cbe7fd"
+                                },
+                                {
+                                    "path":  "Test/Fuel/scenarios/03-natural-gas-non-metro-m3.json",
+                                    "sha256":  "4c0b0a7cb8f78025ff4f9d369e0a05202cf42231a06de44a3c61772907a3045c"
+                                },
+                                {
+                                    "path":  "Test/Fuel/TestInput_Fuel.json",
+                                    "sha256":  "effe07a2bfe0fcdeaa7f1a3b31d6939b72efb34ec18f844aa18f1f876fe3b056"
+                                },
+                                {
+                                    "path":  "Test/Fuel/TestResults_Fuel.json",
+                                    "sha256":  "918367261452d551e28c569ea752d2edf9ff4d21a9138dccf1d0c52277c535a3"
+                                },
+                                {
+                                    "path":  "Test/LULUCF/TestInput_LULUCF.json",
+                                    "sha256":  "dec7851d6e537af54dfaba75d73955d999186c1fd5f722eed70d9040996939dd"
+                                },
+                                {
+                                    "path":  "Test/LULUCF/TestResults_LULUCF.json",
+                                    "sha256":  "f18931a8074e95af77f797c9631c61bf2825cab6b02b6b3a6951ee84ec092f1e"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/00-default-scenario.json",
+                                    "sha256":  "780eeabc00f378532738361ec090f2120dc6e2f6647616f4e11d0692bf73c7ef"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/01-niralignment-4-3-manuremanagement-dairy-01.json",
+                                    "sha256":  "08f17e7368c0bb9194d2d49fde437d87f2e2b7bc07727c3892212625d12e03cc"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/02-niralignment-4-3-manuremanagement-dairy-02.json",
+                                    "sha256":  "abe6b2fbcfad386c86ac739723dc7859a6dd22153e8060fa9b7983220662b3fb"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/03-niralignment-4-3-manuremanagement-dairy-03.json",
+                                    "sha256":  "3fccda0ef78d9666779597457b46fdb37216826b5c6dde84e97d8fcd68727789"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/04-niralignment-4-3-manuremanagement-dairy-04.json",
+                                    "sha256":  "8b7c80f65b791fad1bc3d2ce4adc05c063c499449a5cad8752307c0d5cd38713"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/05-niralignment-4-3-manuremanagement-dairy-05.json",
+                                    "sha256":  "907a945ac896d9c5c659e3049c2d117955c0176f20d346f615fcbdbad1e77c73"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/06-niralignment-4-3-manuremanagement-dairy-06.json",
+                                    "sha256":  "5d34eab527183461a97b95fc9d190d841c0381c98d40190410d2129c943f2289"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/07-niralignment-4-3-manuremanagement-dairy-07.json",
+                                    "sha256":  "5945cab839ac5d07de7ac5a7de20a315bc5e314df33016dcfbea954c9d243d41"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/09-niralignment-4-3-manuremanagement-dairy-09.json",
+                                    "sha256":  "b5523e483e1b501191b0cb7e1ab00c7bd52930355323803d6afbc58861b897b9"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/10-niralignment-4-3-manuremanagement-dairy-10.json",
+                                    "sha256":  "d3b714837793fcfa9db50f1ac1078e257630ea1d868e862f792cfa1c88bc4566"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/11-niralignment-4-3-manuremanagement-dairy-11.json",
+                                    "sha256":  "ba848614af3a5860dd3673bcc1c8671c79c0fa323ef27efc2fa464ae7ae9c25d"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/12-niralignment-4-3-manuremanagement-dairy-12.json",
+                                    "sha256":  "3568ce0c2bd12c5afe20f4a314a6b439b6ea6a39b4ac544f407c4e090553c96b"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/scenarios/13-sump-and-dispersal-solids-separated.json",
+                                    "sha256":  "aa5354a8dc26f3db68d31586a7725ca04244ca614f67a8c844730fea4c50f883"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/TestInput_ManureManagement_Dairy.json",
+                                    "sha256":  "cdb2e8b69ed7b1bd71e61aa20c62c4aeabe56a631eb02a8b0c0540bcf2e6aa19"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Dairy/TestResults_ManureManagement_Dairy.json",
+                                    "sha256":  "e15dce40e87d99c07c6589c914034f0570838e4cbe47f1f51f5922c83acc5fc6"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/scenarios/00-default-scenario.json",
+                                    "sha256":  "5954b563aa8c7a23220e9f2b4c09810d491bf65d0e26eb8d83a61dac0df1f38c"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/scenarios/01-niralignment-4-1-manuremanagement-feedlot-01.json",
+                                    "sha256":  "126d0f124328858221c3f78ba488896b3913976a17f2ddfcac6d401f65bbe448"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/scenarios/02-niralignment-4-1-manuremanagement-feedlot-02.json",
+                                    "sha256":  "62a9651a0d6c19f7547b665c6a62ceb57fe67cbc3c7ff4bab7e7b5a24443d7e1"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/scenarios/03-niralignment-4-1-manuremanagement-feedlot-03.json",
+                                    "sha256":  "0885e40e6657f9ae2ef2d1aa4c0b68fe5f203bb16b07559ef2f876cbbd4398c7"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/scenarios/04-niralignment-4-1-manuremanagement-feedlot-04.json",
+                                    "sha256":  "14dd70e926a9c6f37be9b8a6eb420217c09ec87fbbd2880dbb6f68adbdcc5acf"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/scenarios/07-niralignment-4-1-manuremanagement-feedlot-07.json",
+                                    "sha256":  "3afdab0dde3394f199c9352509ecc7a021e7cac604b85bc57926c716d395814e"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/scenarios/08-niralignment-4-1-manuremanagement-feedlot-08.json",
+                                    "sha256":  "c2205b0b4068ae67e2d7f636eda0d603d7cca37f8177b40d1655f1553d131ae6"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/TestInput_ManureManagement_Feedlot.json",
+                                    "sha256":  "34cec6981befb3eb04c7d248af3f62ea8d7dcb04ee3141b8cae09aba6a1cb272"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Feedlot/TestResults_ManureManagement_Feedlot.json",
+                                    "sha256":  "8d58fea88ee127e1f6d1e4558a0eb12f5f496ee169038731330f017897a72856"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/00-default-scenario.json",
+                                    "sha256":  "d7ced6373fe8159136f5cbc9d169147a61bd62e2660fc420ba32305afb913167"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/01-niralignment-4-2-manuremanagement-pasturebeef-01.json",
+                                    "sha256":  "415e8d1d2559934b0bc8af6da4760963f3ff025f71e283301616f2fae4b542e7"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/02-niralignment-4-2-manuremanagement-pasturebeef-02.json",
+                                    "sha256":  "f86317293c767f40f68f8b91112f83865f9c3370062d81c0a0acc6146c177e97"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/03-niralignment-4-2-manuremanagement-pasturebeef-03.json",
+                                    "sha256":  "1b33f66ca7f2e1da5124f799da4b9d289aa497e6b6ffc3b33798c31ff885ddf0"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/04-niralignment-4-2-manuremanagement-pasturebeef-04.json",
+                                    "sha256":  "6fc30aceaafd84f4844f30a4af8066b114744fca73ff61c447c6f2a15e90f0d6"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/05-niralignment-4-2-manuremanagement-pasturebeef-05.json",
+                                    "sha256":  "1e632d2f44e07bc7d7f664972a190fdc1a77e03c1f0563b0308f1554774d13ac"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/06-niralignment-4-2-manuremanagement-pasturebeef-06.json",
+                                    "sha256":  "1fd3e139e1dca13ac202a37261184b8e055b0cc22eb8b8710005a0ca7cf5139a"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/07-niralignment-4-2-manuremanagement-pasturebeef-07.json",
+                                    "sha256":  "ef23010133f76d8f7effcd959c275d082e4b92b75f7f7a1afbec3ff4e3ecfc94"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/08-niralignment-4-2-manuremanagement-pasturebeef-08.json",
+                                    "sha256":  "a7829f3ddaf6527849c89b3180aa301269d17f66fe835f8bbd7b0a33f5a4ea4b"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/scenarios/09-niralignment-4-2-manuremanagement-pasturebeef-09.json",
+                                    "sha256":  "8099a182cb22f65442bd2aa3e9d3d0c348964c9d760e25f746fbf583e4282b81"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/TestInput_ManureManagement_PastureBeef.json",
+                                    "sha256":  "da1ed1c8cc5d7d2aab3a4ef46c76d9414856e8e0219640f7824fdb43111abb55"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/PastureBeef/TestResults_ManureManagement_PastureBeef.json",
+                                    "sha256":  "d8384ce393df862a47afd14615911f52016ebc590c35032db7a9098840dec7f2"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/00-default-scenario.json",
+                                    "sha256":  "9cef74b36076fbef6e384ad3e92ed34dfd9ba799cd8a803f9a67c7342d098788"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/01-niralignment-4-5-manuremanagement-pigs-01.json",
+                                    "sha256":  "206c18746bc743aea8aa3b4cbb0cc638e2b55be5dc5d06a8485c45deadf5fe88"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/02-niralignment-4-5-manuremanagement-pigs-02.json",
+                                    "sha256":  "eb8612db251bf8259d4a30c6a0b1f120ad8c2895bd8620ab73aa42b47bf86beb"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/03-niralignment-4-5-manuremanagement-pigs-03.json",
+                                    "sha256":  "00f3125cd21d4599d17ce1e976587ac1138528791f317909758cf9fcf973985e"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/04-niralignment-4-5-manuremanagement-pigs-04.json",
+                                    "sha256":  "bfaba9edd2a30a204c10717f92fce1faac5b5b4cff29c254947dd9456c5af536"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/05-niralignment-4-5-manuremanagement-pigs-05.json",
+                                    "sha256":  "746f6c19c482f0c9157bb8c9c21e1873ff29f67b59b08ab07b043c3f042c057b"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/06-niralignment-4-5-manuremanagement-pigs-06.json",
+                                    "sha256":  "760328c79742539175c445e86cd05af3c95e6c2d070a9988a5e047039d8fc505"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/11-niralignment-4-5-manuremanagement-pigs-11.json",
+                                    "sha256":  "8caf3795d761999116fa5a5dc369b31b4e9781ea2a3ae83add8a9fcfd9628d95"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/12-niralignment-4-5-manuremanagement-pigs-12.json",
+                                    "sha256":  "fb2b4b413cc8ad424d68000400da950c399a7b7f437ca129b339095316d2bbfd"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/13-niralignment-4-5-manuremanagement-pigs-13.json",
+                                    "sha256":  "e79d6c92937ff8226fbb459060bf4389599fed3ec967877da70d7035da1ffc40"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/16-niralignment-4-5-manuremanagement-pigs-16.json",
+                                    "sha256":  "db3af7392b1f1c6d81a6a50cf38519aae456442e7c4b6051de01ab60d03fc833"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/17-niralignment-4-5-manuremanagement-pigs-17.json",
+                                    "sha256":  "81e5abf75a69602b62e678d7b279cabf2722bc2536a0fd31af59fcaa675dfa7a"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/18-niralignment-4-5-manuremanagement-pigs-18.json",
+                                    "sha256":  "f5c1be1933e0191feb23f6c5b398097bab4762a368f7b88b8356fe1af48bb451"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/19-niralignment-4-5-manuremanagement-pigs-19.json",
+                                    "sha256":  "2ff6b33e6e483a39b7b310fb12c7e4b491e4584e98a78bdf72b671537fa08cc9"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/20-niralignment-4-5-manuremanagement-pigs-20.json",
+                                    "sha256":  "dcf705591a4bea8b5c3c2cc241410442a9f6e6ad93660dc00a518efd47008c02"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/21-niralignment-4-5-manuremanagement-pigs-21.json",
+                                    "sha256":  "e54fee864b80d261c34eebc2aa88d0d5be877cf0b122d546cbd4390361508e14"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/scenarios/22-niralignment-4-5-manuremanagement-pigs-22.json",
+                                    "sha256":  "f4a769a759cef7b5ce874f0852789d760beda2895e2896e86220e0aad8f8a0fe"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/TestInput_ManureManagement_Pigs.json",
+                                    "sha256":  "39dace08166e82e8cd6cce23dd0397578a2317dafa1fb115f7d52802fcb03a8e"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Pigs/TestResults_ManureManagement_Pigs.json",
+                                    "sha256":  "9feccc856f3876fc5f2e52d00752409d0f39ac37154f2fc27ce46431962a9e5b"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/00-default-scenario.json",
+                                    "sha256":  "c0f64363a7590817dcedfd9806934cc948b767676255f0ab64a1dff369e0f68e"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/01-niralignment-4-6-manuremanagement-poultry-01.json",
+                                    "sha256":  "89a3538b5d491eb489348643d5f020ff00a4e820570c08a43e08771c48fba74d"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/02-niralignment-4-6-manuremanagement-poultry-02.json",
+                                    "sha256":  "739c4122edb3d188e435d8b4bf300dd2b3fecca52cf20bc7f81c8bc3db5aef4a"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/03-niralignment-4-6-manuremanagement-poultry-03.json",
+                                    "sha256":  "dd7a862330069dbbc2ffa662f2dda900451d146ad41eafabe357b2c6ac80ea27"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/04-niralignment-4-6-manuremanagement-poultry-04.json",
+                                    "sha256":  "d2d6a84082c1a056c857966a77b35c7f8ed49c2fe870d5e8804554e8f39cec9c"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/05-niralignment-4-6-manuremanagement-poultry-05.json",
+                                    "sha256":  "cdd7f8008ba441b3c80ece20401d24e8dcdc442c4146dab803b6fadbf8bdc47c"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/06-niralignment-4-6-manuremanagement-poultry-06.json",
+                                    "sha256":  "d95171f38736812293eb6ab648b7f66971c2ff40b6bc3abc5fd3871c18d82436"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/07-niralignment-4-6-manuremanagement-poultry-07.json",
+                                    "sha256":  "9dcd99fb6107b6b1e954c0f3f741244c9ecfc354710c9fde5af78e03265f700b"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/08-niralignment-4-6-manuremanagement-poultry-08.json",
+                                    "sha256":  "0fc23dcdd3ae8df509ef4a57d5f3d1c29e78b19603a2b128a3d41e8cbb9e0a87"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/11-niralignment-4-6-manuremanagement-poultry-11.json",
+                                    "sha256":  "f299786b6e524879943cd18534a026b2a67ec6894e78166a84641514b60a0af7"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/12-niralignment-4-6-manuremanagement-poultry-12.json",
+                                    "sha256":  "a7607f8044dbf0ca1a58a403461daf126a2401947932f048301f07bb1249f4ef"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/13-niralignment-4-6-manuremanagement-poultry-13.json",
+                                    "sha256":  "736e7a5fccdb6d16c63b5ab19be2e864f0e0d9bb4f911821be205814f2f087f4"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/14-niralignment-4-6-manuremanagement-poultry-14.json",
+                                    "sha256":  "305934f6568d56649eb7ecd43dac2d11953b0a0416ae55de7a308c9a64dc8d78"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/15-niralignment-4-6-manuremanagement-poultry-15.json",
+                                    "sha256":  "9aba7bc8bc4f738de190f4f7bf82a819eb3091a30c75d1eb3f7bed5c33206a4e"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/16-niralignment-4-6-manuremanagement-poultry-16.json",
+                                    "sha256":  "a258d3fbe3d65bd9e9b9f64c496566f6bb0efafe3125787717b225df1c50d909"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/17-niralignment-4-6-manuremanagement-poultry-17.json",
+                                    "sha256":  "303cfc64814e80b3b8174f47896c92a95b6c0604b2149c9d8c1b24907363c0a0"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/scenarios/18-niralignment-4-6-manuremanagement-poultry-18.json",
+                                    "sha256":  "fe2e5517343c707aff8abc5afdaab6b50fca19e698926214246885cd9a32f62e"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/TestInput_ManureManagement_Poultry.json",
+                                    "sha256":  "d4a6196a65ae69337dddc66a1571ac6a0c59a6da65283d64ec088b338362d06c"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Poultry/TestResults_ManureManagement_Poultry.json",
+                                    "sha256":  "8f7875a7b76a125fb17e55ec4fdf8a092db4dd684fadad1049e1e84eaddcf318"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/00-default-scenario.json",
+                                    "sha256":  "13783b6a367f595a5fd10a85514534f25ce6e2ed77878d25c861865d7cb49896"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/01-niralignment-4-4-manuremanagement-sheep-01.json",
+                                    "sha256":  "ecb294ff2062daf47afa1603cd6b2af9dbf7d6565ce6410d7eb468d593d3d1b5"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/02-niralignment-4-4-manuremanagement-sheep-02.json",
+                                    "sha256":  "5dc3b7dff93d0eb9c7a542db28a8989412c0f6dbc039775e07225321d98b29c5"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/03-niralignment-4-4-manuremanagement-sheep-03.json",
+                                    "sha256":  "fc6e6c21521641473d3dea625ae677e443ebdb4095e2c4351b28c7e9815ed0ea"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/04-niralignment-4-4-manuremanagement-sheep-04.json",
+                                    "sha256":  "5fdd78f8ec7f301f4214919a894fc5e7ff80b7f8d867bd35a527f1ed9fdbda59"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/05-niralignment-4-4-manuremanagement-sheep-05.json",
+                                    "sha256":  "df5cc56644f2e5a2d48162112c1713cedf365f32371d552e1166c268ef8e79b9"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/06-niralignment-4-4-manuremanagement-sheep-06.json",
+                                    "sha256":  "815a63fd4378f6f472cd1e02c3ed9c20941e4a186e6cc6bffc06704a2c04e474"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/07-niralignment-4-4-manuremanagement-sheep-07.json",
+                                    "sha256":  "eda38187cdb3b8bf85b94203fb464fcf32cba4b52df78d0dca7495a320b81691"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/08-niralignment-4-4-manuremanagement-sheep-08.json",
+                                    "sha256":  "0526f7d60208010446868f5fba35c66cb03d420abb3576d56b3cbdcb801058b4"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/09-niralignment-4-4-manuremanagement-sheep-09.json",
+                                    "sha256":  "b2f0ff46b290df5251efd6352b8b162f87c39505247d19d76e418eb70be1a066"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/10-niralignment-4-4-manuremanagement-sheep-10.json",
+                                    "sha256":  "c664eaa8a180d6c977f32ca76df826365848f974f2b49c5f4fee0d6a94b504f1"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/scenarios/11-niralignment-4-4-manuremanagement-sheep-11.json",
+                                    "sha256":  "7534136ad29f4b954775166e1cc404e9f3cd04d862234620f620054f8dec14e4"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/TestInput_ManureManagement_Sheep.json",
+                                    "sha256":  "f300356bc1fb5ffcb90eadab3efb97e34f2934032ac73571360af22a3e9a619d"
+                                },
+                                {
+                                    "path":  "Test/ManureManagement/Sheep/TestResults_ManureManagement_Sheep.json",
+                                    "sha256":  "5fe17fec45a5f7114651d64403a7611896155f926b4ed569fcb68a8803bb6a52"
+                                },
+                                {
+                                    "path":  "Test/Refrigerants/TestInput_Refrigerants.json",
+                                    "sha256":  "370def43511de5a0e9a60ee7ebe4ffe3d41135f4ba8f3c9a9fd882de67d26700"
+                                },
+                                {
+                                    "path":  "Test/Refrigerants/TestResults_Refrigerants.json",
+                                    "sha256":  "04ae21796f82492a0e8b51f866896fd9c5f9e5b417445e61900e9142c5e74160"
+                                },
+                                {
+                                    "path":  "Test/RiceCultivation/TestInput_RiceCultivation.json",
+                                    "sha256":  "0c0f1be4e287c6bfc2df5d49ed90cfd6f080efa957d7d8fd4507be9c82619907"
+                                },
+                                {
+                                    "path":  "Test/RiceCultivation/TestResults_RiceCultivation.json",
+                                    "sha256":  "50dcb0e5f20b14d471b5458e1ee0fd5b4b9b7a5a74d415235a1b9ded1ca2ddff"
+                                },
+                                {
+                                    "path":  "Test/Scope3/scenarios/00-default-scenario.json",
+                                    "sha256":  "296ccd36124762528bed02f51a8003a0c01bfc1d3bb2f2d0a182a584e99d1718"
+                                },
+                                {
+                                    "path":  "Test/Scope3/scenarios/01-niralignment-13-scope3-01.json",
+                                    "sha256":  "acb2ceffd5f89637ec31f58c0b2457b04c859637ef9516de6be84a6741362073"
+                                },
+                                {
+                                    "path":  "Test/Scope3/scenarios/02-niralignment-13-scope3-02.json",
+                                    "sha256":  "0b377a5b21e81fc1bd75b524c1fcf0f87e9968affc03e5713651c60fb310adc8"
+                                },
+                                {
+                                    "path":  "Test/Scope3/scenarios/02-niralignment-13-scope3-03.json",
+                                    "sha256":  "d63c29966a64427c903a043424f7d931a66cc4e3201a16ca8a1ac550e8e06850"
+                                },
+                                {
+                                    "path":  "Test/Scope3/TestInput_Scope3.json",
+                                    "sha256":  "a33e2967687220205f8e254b7419cfd51562098bc246c2c59bb6567dce3e0840"
+                                },
+                                {
+                                    "path":  "Test/Scope3/TestResults_Scope3.json",
+                                    "sha256":  "ddccc3f86e17c1a1c3091ff15a2f4211fc49f98dace9831b2c8884a098bb6338"
+                                },
+                                {
+                                    "path":  "Test/SupplementaryCO2/TestInput_SupplementaryCO2.json",
+                                    "sha256":  "817d06d6589b8ac4aa17d6c5741f0274096625e4c70897961bb69a7668d0d521"
+                                },
+                                {
+                                    "path":  "Test/SupplementaryCO2/TestResults_SupplementaryCO2.json",
+                                    "sha256":  "5e9481ac900910be9a7e0610989324af423be27190998ed88f771f886bfc8f2a"
+                                },
+                                {
+                                    "path":  "Test/Test.json",
+                                    "sha256":  "1405c066142aeaeb9d6affbde5a66ceb692b7fab4c01159470bfc942ad1db728"
+                                },
+                                {
+                                    "path":  "Test/WasteSolid/TestInput_WasteSolid.json",
+                                    "sha256":  "08137eb3c2cc9ddcf6d12ee736b2c7c807ea30d152c5ec3283b5ec533b78e2ec"
+                                },
+                                {
+                                    "path":  "Test/WasteSolid/TestResults_WasteSolid.json",
+                                    "sha256":  "d22fc7f86e0b0a14e4da85044b0508837ba906c7f981bb19c390663d099dac33"
+                                },
+                                {
+                                    "path":  "Test/Wastewater/TestInput_Wastewater.json",
+                                    "sha256":  "ceab63405e9b7df684fa221bc1e21bdf084f0cbf9768c80cac4da780eed8dd85"
+                                },
+                                {
+                                    "path":  "Test/Wastewater/TestResults_Wastewater.json",
+                                    "sha256":  "3a3d9236f39314be97fb4075d02e9b685985df269b39429000901765abbbdf8f"
+                                },
+                                {
+                                    "path":  "TestExcel/10_SolidWaste_test_2340_20261203.xlsx",
+                                    "sha256":  "c58061552054da6d5a2e5d45c35e81fc1192df3c242ee79aa67b90293104ee2d"
+                                },
+                                {
+                                    "path":  "TestExcel/11_Wastewater_test_2341_20261203.xlsx",
+                                    "sha256":  "24dc3ad178f76302fbdc0cc28804161cb5ff0cae282926c6e13964ef1d005998"
+                                },
+                                {
+                                    "path":  "TestExcel/12_SupplementaryCO2_test_2340_20261203.xlsx",
+                                    "sha256":  "4c36e5c1defbf794b60daf14d4d6311b3a34e5d16c73552b44643981d38b31c6"
+                                },
+                                {
+                                    "path":  "TestExcel/13_Scope3_test_Default_scenario_2108_20261203.xlsx",
+                                    "sha256":  "797c4ca486bbbadc7d654ce05bea79e17bc981f9af48f9159af5c0d12f8f1c7b"
+                                },
+                                {
+                                    "path":  "TestExcel/14_Electricity_Scope2_test_2338_20261203.xlsx",
+                                    "sha256":  "0827d47a0e62936f759bc0b00e6eb0475c63a18bbe681098846db978fe5d171c"
+                                },
+                                {
+                                    "path":  "TestExcel/16_LULUCF_test_2341_20261203.xlsx",
+                                    "sha256":  "4dc6318b34c2cb1a820847350ee6aadbe7e387fde6586ae2c85edbda5ffab09a"
+                                },
+                                {
+                                    "path":  "TestExcel/3_1_Enteric_Feedlot_test_Default_scenario_2338_20261203.xlsx",
+                                    "sha256":  "3cd0f48bfd2d19cd97300b3cc90d3266640faae2224b3cdc5c282ab1aebe8bec"
+                                },
+                                {
+                                    "path":  "TestExcel/3_2_Enteric_BeefPasture_test_Default_scenario_2037_20261203.xlsx",
+                                    "sha256":  "f3211f6f7629d08e30253632a8a9f7a12fcc2bff88702987842f25bde364ee51"
+                                },
+                                {
+                                    "path":  "TestExcel/3_3_Enteric_Dairy_test_Default_scenario_2338_20261203.xlsx",
+                                    "sha256":  "4aafb71a1369257ca900d584e82256c4595ac979056e4e0a9e87587ce7ff1ae7"
+                                },
+                                {
+                                    "path":  "TestExcel/3_4_Enteric_Sheep_test_Default_scenario_2338_20261203.xlsx",
+                                    "sha256":  "171745c636da479bcd5b0fea55b9c6d318ec5931ef10830593d22bb9c03f8fcd"
+                                },
+                                {
+                                    "path":  "TestExcel/3_5_Enteric_Pigs_test_Default_scenario_2339_20261203.xlsx",
+                                    "sha256":  "a5b17196e8ad8bc96c147dfed809e6aea684fc2101b1cf67252a49afd9e3997e"
+                                },
+                                {
+                                    "path":  "TestExcel/4_1_ManureManagement_Feedlot_test_Default_scenario_2339_20261203.xlsx",
+                                    "sha256":  "125502cd473096598dea391c6b0067c1a4dc121740eea59fbd425369f0e30f84"
+                                },
+                                {
+                                    "path":  "TestExcel/4_2_ManureManagement_BeefPasture_test_Default_scenario_2041_20261203.xlsx",
+                                    "sha256":  "547b6d3c354661cd53bc2e52bebde16c07f02f818781e3211eb6336d12fef823"
+                                },
+                                {
+                                    "path":  "TestExcel/4_3_ManureManagement_Dairy_test_Default_scenario_2339_20261203.xlsx",
+                                    "sha256":  "c0bdff00639e4c53851205de3a000cdcb545e9987da13967f2a394d8745d5fa6"
+                                },
+                                {
+                                    "path":  "TestExcel/4_4_ManureManagement_Sheep_test_Default_scenario_2340_20261203.xlsx",
+                                    "sha256":  "ce0545469a772d86bda9d46adbbef80b4ef202189124fe972b37c66274163ea5"
+                                },
+                                {
+                                    "path":  "TestExcel/4_5_ManureManagement_Pigs_test_Default_scenario_2339_20261203.xlsx",
+                                    "sha256":  "d5620737f15cbf00bd7d8584f507de657461d4240981f42809161851ed069943"
+                                },
+                                {
+                                    "path":  "TestExcel/4_6_ManureManagement_Poultry_test_Default_scenario_2339_20261203.xlsx",
+                                    "sha256":  "988bf6adf29753c9601b2981462ebb225a450cfb5ff55b0920bfaf8c55157354"
+                                },
+                                {
+                                    "path":  "TestExcel/5_Fertiliser_test_Default_2048_20261203.xlsx",
+                                    "sha256":  "045362079f9a3ec92e2ce366e2b055c443daaccbb52568bab4c1db5e6f057497"
+                                },
+                                {
+                                    "path":  "TestExcel/6_AgriculturalResidue_test_2338_20261203.xlsx",
+                                    "sha256":  "c1fc04b8711007f6f54dd08294393ad66ceb9b56b30c5703d4ab03df671c1a46"
+                                },
+                                {
+                                    "path":  "TestExcel/7_RiceCultivation_test_2340_20261203.xlsx",
+                                    "sha256":  "9832d3ed9841fc22f31734e402c9163eb912ebacc20fa549497cbfe46ff9bf46"
+                                },
+                                {
+                                    "path":  "TestExcel/8_Fuel_test_Default_scenario_2338_20261203.xlsx",
+                                    "sha256":  "d52176f66febf75b642bbda218d43ceb883a3ffc2630ca43877cc29859ddef15"
+                                },
+                                {
+                                    "path":  "TestExcel/9_Refrigerants_test_2340_20261203.xlsx",
+                                    "sha256":  "1e7b09758406cb9f0f07b783f61b045779d2f87cc3a46798b32663e6825e40ca"
+                                },
+                                {
+                                    "path":  "TestExcel/Enterprise_CroppingCotton_test_2227_20261203_2.xlsx",
+                                    "sha256":  "93e27a981521f10948793445b31ea8ad2b7c44982ff0b1095a924f41e11a3986"
+                                },
+                                {
+                                    "path":  "TestExcel/Enterprise_CroppingGrains_test_2230_20261203.xlsx",
+                                    "sha256":  "72b8e60eff106e32e66a74d4248242efe87c8b2377131ed6a4c4c1690b7231e8"
+                                },
+                                {
+                                    "path":  "TestExcel/Enterprise_Dairy_test_2232_20261203.xlsx",
+                                    "sha256":  "a574065e2e4378847cfb2b29314f831ac59fc06c96fe1a2929bad60edbced3b1"
+                                },
+                                {
+                                    "path":  "TestExcel/Enterprise_Feedlot_test_2234_20261203.xlsx",
+                                    "sha256":  "fb977fa4e9efdb3dafc7c25f2dcf79f782ae24860e697d5d0db988aa189452e8"
+                                },
+                                {
+                                    "path":  "TestExcel/Enterprise_PastureBeef_test_Southern_2238_20261203.xlsx",
+                                    "sha256":  "0c91eeb8f66e02137b3007a208b4830664ee5ed9fff02bf2d35f30332dd33758"
+                                },
+                                {
+                                    "path":  "TestExcel/Enterprise_Pigs_test_2241_20261203.xlsx",
+                                    "sha256":  "90a7a100333933c698a9f325b97ec08bab5f7d0900fae5bf7456364061006bfe"
+                                },
+                                {
+                                    "path":  "TestExcel/Enterprise_Poultry_test_2242_20261203.xlsx",
+                                    "sha256":  "badc3df00f6839d6efef53bc4c052465a3997a259a53b42f3f8a59e3a7cf217f"
+                                },
+                                {
+                                    "path":  "TestExcel/Enterprise_Sheep_test_2245_20261203.xlsx",
+                                    "sha256":  "13fcda96f7bca85c906f35be6b5729c10ad58653ecaf45f6cd5d4a2eb8c874ee"
+                                }
+                            ],
+                  "byTest":  [
+                                 {
+                                     "test":  "Enterprise_PastureBeef",
+                                     "testExcelFile":  "Enterprise_PastureBeef",
+                                     "workbook":  "Enterprises/Enterprise_PastureBeef_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/Enterprise_PastureBeef_test_Southern_2238_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "Enterprise_CroppingCotton",
+                                     "testExcelFile":  "Enterprise_CroppingCotton",
+                                     "workbook":  "Enterprises/Enterprise_CroppingCotton_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/Enterprise_CroppingCotton_test_2227_20261203_2.xlsx"
+                                 },
+                                 {
+                                     "test":  "Enterprise_CroppingGrains",
+                                     "testExcelFile":  "Enterprise_CroppingGrains",
+                                     "workbook":  "Enterprises/Enterprise_CroppingGrains_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/Enterprise_CroppingGrains_test_2230_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "Enterprise_Dairy",
+                                     "testExcelFile":  "Enterprise_Dairy",
+                                     "workbook":  "Enterprises/Enterprise_Dairy_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/Enterprise_Dairy_test_2232_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "Enterprise_Feedlot",
+                                     "testExcelFile":  "Enterprise_Feedlot",
+                                     "workbook":  "Enterprises/Enterprise_Feedlot_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/Enterprise_Feedlot_test_2234_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "Enterprise_Poultry",
+                                     "testExcelFile":  "Enterprise_Poultry",
+                                     "workbook":  "Enterprises/Enterprise_Poultry_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/Enterprise_Poultry_test_2242_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "Enterprise_Pigs",
+                                     "testExcelFile":  "Enterprise_Pigs",
+                                     "workbook":  "Enterprises/Enterprise_Pigs_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/Enterprise_Pigs_test_2241_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "Enterprise_Sheep",
+                                     "testExcelFile":  "Enterprise_Sheep",
+                                     "workbook":  "Enterprises/Enterprise_Sheep_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/Enterprise_Sheep_test_2245_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "6_AgResidue",
+                                     "testExcelFile":  "6_AgriculturalResidue",
+                                     "workbook":  "Modules/6_AgriculturalResidue_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/6_AgriculturalResidue_test_2338_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "14_Electricity",
+                                     "testExcelFile":  "14_Electricity",
+                                     "workbook":  "Modules/14_Electricity_Scope2_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/14_Electricity_Scope2_test_2338_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "5_Fertiliser",
+                                     "testExcelFile":  "5_Fertiliser",
+                                     "workbook":  "Modules/5_Fertiliser_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/5_Fertiliser_test_Default_2048_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "8_Fuel",
+                                     "testExcelFile":  "8_Fuel",
+                                     "workbook":  "Modules/8_Fuel_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/8_Fuel_test_Default_scenario_2338_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "3_1_Enteric_Feedlot",
+                                     "testExcelFile":  "3_1_Enteric_Feedlot",
+                                     "workbook":  "Modules/3_1_Enteric_Feedlot_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/3_1_Enteric_Feedlot_test_Default_scenario_2338_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "3_2_Enteric_BeefPasture",
+                                     "testExcelFile":  "3_2_Enteric_BeefPasture",
+                                     "workbook":  "Modules/3_2_Enteric_BeefPasture_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/3_2_Enteric_BeefPasture_test_Default_scenario_2037_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "3_3_Enteric_Dairy",
+                                     "testExcelFile":  "3_3_Enteric_Dairy",
+                                     "workbook":  "Modules/3_3_Enteric_Dairy_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/3_3_Enteric_Dairy_test_Default_scenario_2338_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "3_4_Enteric_Sheep",
+                                     "testExcelFile":  "3_4_Enteric_Sheep",
+                                     "workbook":  "Modules/3_4_Enteric_Sheep_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/3_4_Enteric_Sheep_test_Default_scenario_2338_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "3_5_Enteric_Pigs",
+                                     "testExcelFile":  "3_5_Enteric_Pigs",
+                                     "workbook":  "Modules/3_5_Enteric_Pigs_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/3_5_Enteric_Pigs_test_Default_scenario_2339_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "4_1_ManureManagement_Feedlot",
+                                     "testExcelFile":  "4_1_ManureManagement_Feedlot",
+                                     "workbook":  "Modules/4_1_ManureManagement_Feedlot_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/4_1_ManureManagement_Feedlot_test_Default_scenario_2339_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "4_2_ManureManagement_PastureBeef",
+                                     "testExcelFile":  "4_2_ManureManagement_BeefPasture",
+                                     "workbook":  "Modules/4_2_ManureManagement_BeefPasture_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/4_2_ManureManagement_BeefPasture_test_Default_scenario_2041_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "4_3_ManureManagement_Dairy",
+                                     "testExcelFile":  "4_3_ManureManagement_Dairy",
+                                     "workbook":  "Modules/4_3_ManureManagement_Dairy_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/4_3_ManureManagement_Dairy_test_Default_scenario_2339_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "4_5_ManureManagement_Pigs",
+                                     "testExcelFile":  "4_5_ManureManagement_Pigs",
+                                     "workbook":  "Modules/4_5_ManureManagement_Pigs_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/4_5_ManureManagement_Pigs_test_Default_scenario_2339_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "4_6_ManureManagement_Poultry",
+                                     "testExcelFile":  "4_6_ManureManagement_Poultry",
+                                     "workbook":  "Modules/4_6_ManureManagement_Poultry_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/4_6_ManureManagement_Poultry_test_Default_scenario_2339_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "4_4_ManureManagement_Sheep",
+                                     "testExcelFile":  "4_4_ManureManagement_Sheep",
+                                     "workbook":  "Modules/4_4_ManureManagement_Sheep_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/4_4_ManureManagement_Sheep_test_Default_scenario_2340_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "9_Refrigerants",
+                                     "testExcelFile":  "9_Refrigerants",
+                                     "workbook":  "Modules/9_Refrigerants_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/9_Refrigerants_test_2340_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "7_RiceCultivation",
+                                     "testExcelFile":  "7_RiceCultivation",
+                                     "workbook":  "Modules/7_RiceCultivation_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/7_RiceCultivation_test_2340_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "13_Scope3",
+                                     "testExcelFile":  "13_Scope3",
+                                     "workbook":  "Modules/13_Scope3_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/13_Scope3_test_Default_scenario_2108_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "12_SupplementaryCO2",
+                                     "testExcelFile":  "12_SupplementaryCO2",
+                                     "workbook":  "Modules/12_SupplementaryCO2_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/12_SupplementaryCO2_test_2340_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "10_WasteSolid",
+                                     "testExcelFile":  "10_SolidWaste",
+                                     "workbook":  "Modules/10_SolidWaste_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/10_SolidWaste_test_2340_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "11_Wastewater",
+                                     "testExcelFile":  "11_Wastewater",
+                                     "workbook":  "Modules/11_Wastewater_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/11_Wastewater_test_2341_20261203.xlsx"
+                                 },
+                                 {
+                                     "test":  "16_LULUCF",
+                                     "testExcelFile":  "16_LULUCF",
+                                     "workbook":  "Modules/16_LULUCF_VEERG_1.2.1.xlsx",
+                                     "testWorkbook":  "TestExcel/16_LULUCF_test_2341_20261203.xlsx"
+                                 }
+                             ]
+              }
+}
