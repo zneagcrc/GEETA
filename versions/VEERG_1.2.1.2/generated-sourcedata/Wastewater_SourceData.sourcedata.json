@@ -1,0 +1,133 @@
+{
+    "generatedFrom":  "Wastewater_SourceData.xlf",
+    "generatedAt":  "2026-11-18T14:15:14Z",
+    "schemaVersion":  1,
+    "tables":  [
+                   {
+                       "name":  "Waste_EmissionFactorsPerCommodity",
+                       "title":  "Emission factors per commodity",
+                       "variable":  "CODin,c, Rc",
+                       "description":  "",
+                       "unit":  "kg COD/m3, fraction",
+                       "source":  "VEERG 2026: Table A.4.1.5",
+                       "variation":  "",
+                       "header":  [
+                                      "Commodity c",
+                                      "CODin,c (kg COD/m3)",
+                                      "Rc (fraction)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Dairy products",
+                                        0.9,
+                                        0.398
+                                    ],
+                                    [
+                                        "Pulp, paper and paperboard",
+                                        0.4,
+                                        0.547
+                                    ],
+                                    [
+                                        "Meat and poultry",
+                                        6.1,
+                                        0.348
+                                    ],
+                                    [
+                                        "Raw sugar",
+                                        3.8,
+                                        0
+                                    ],
+                                    [
+                                        "Beer",
+                                        6,
+                                        0.723
+                                    ],
+                                    [
+                                        "Wine and other alcoholic beverage",
+                                        1.5,
+                                        0.796
+                                    ],
+                                    [
+                                        "Fruit",
+                                        0.2,
+                                        0.005
+                                    ],
+                                    [
+                                        "Vegetables",
+                                        0.2,
+                                        0.06
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "Waste_MethaneCorrectionFactorWastewater",
+                       "title":  "Methane correction factor for treatment facility type t used to treat wastewater",
+                       "variable":  "CFww,t",
+                       "description":  "",
+                       "unit":  "fraction",
+                       "source":  "VEERG 2026: Table A.4.1.6",
+                       "variation":  "",
+                       "header":  [
+                                      "Facility type t",
+                                      "CFww,t"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Managed aerobic treatment",
+                                        0
+                                    ],
+                                    [
+                                        "Unmanaged aerobic treatment",
+                                        0.3
+                                    ],
+                                    [
+                                        "Anaerobic digestor/reactor",
+                                        0.8
+                                    ],
+                                    [
+                                        "Shallow anaerobic lagoon (<= 2 m)",
+                                        0.2
+                                    ],
+                                    [
+                                        "Deep anaerobic lagoon (> 2m)",
+                                        0.8
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "Waste_MethaneCorrectionFactorSludge",
+                       "title":  "Methane correction factor for treatment facility type t used to treat sludge",
+                       "variable":  "CFsludge,t",
+                       "description":  "",
+                       "unit":  "fraction",
+                       "source":  "VEERG 2026: Table A.4.1.7",
+                       "variation":  "",
+                       "header":  [
+                                      "Facility type t",
+                                      "CFsludge,t"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Managed aerobic treatment",
+                                        0
+                                    ],
+                                    [
+                                        "Unmanaged aerobic treatment",
+                                        0.3
+                                    ],
+                                    [
+                                        "Anaerobic digestor/reactor",
+                                        0.8
+                                    ],
+                                    [
+                                        "Shallow anaerobic lagoon (<= 2 m)",
+                                        0.2
+                                    ],
+                                    [
+                                        "Deep anaerobic lagoon (> 2m)",
+                                        0.8
+                                    ]
+                                ]
+                   }
+               ]
+}

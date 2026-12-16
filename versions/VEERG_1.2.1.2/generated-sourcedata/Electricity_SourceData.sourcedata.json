@@ -1,0 +1,98 @@
+{
+    "generatedFrom":  "Electricity_SourceData.xlf",
+    "generatedAt":  "2026-11-18T14:15:12Z",
+    "schemaVersion":  1,
+    "tables":  [
+                   {
+                       "name":  "Electricity_Scope2Scope3LocationBased",
+                       "title":  "Electricity scope 2 and scope 3 location-based emission factors",
+                       "variable":  "",
+                       "description":  "",
+                       "unit":  "",
+                       "source":  "Australian National Greenhouse Accounts Factors 2025 - Table 1",
+                       "variation":  "VARIATION OF SOURCE DATA: NSW and ACT split into separate rows.",
+                       "header":  [
+                                      "State, Territory or grid description",
+                                      "Scope 2 Emission Factors (kg CO2-e/kWh)",
+                                      "Scope 3 Emission Factors (kg CO2-e/kWh)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "New South Wales",
+                                        0.6,
+                                        0.07
+                                    ],
+                                    [
+                                        "ACT",
+                                        0.6,
+                                        0.07
+                                    ],
+                                    [
+                                        "Victoria",
+                                        0.74,
+                                        0.11
+                                    ],
+                                    [
+                                        "Queensland",
+                                        0.65,
+                                        0.11
+                                    ],
+                                    [
+                                        "South Australia",
+                                        0.21,
+                                        0.03
+                                    ],
+                                    [
+                                        "Western Australia - South West Interconnected System (SWIS)",
+                                        0.45,
+                                        0.1
+                                    ],
+                                    [
+                                        "Western Australia - North Western Interconnected System (NWIS)",
+                                        0.56,
+                                        0.09
+                                    ],
+                                    [
+                                        "Tasmania",
+                                        0.21,
+                                        0.03
+                                    ],
+                                    [
+                                        "Northern Territory - Darwin Katherine Interconnected System (DKIS)",
+                                        0.55,
+                                        0.13
+                                    ],
+                                    [
+                                        "National",
+                                        0.59,
+                                        0.1
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "Electricity_Scope2Scope3MarketBased",
+                       "title":  "Electricity scope 2 and scope 3 market-based emission factors",
+                       "variable":  "",
+                       "description":  "",
+                       "unit":  "",
+                       "source":  "Australian National Greenhouse Accounts Factors 2025 - Table 2a",
+                       "variation":  "",
+                       "header":  [
+                                      "State, Territory or grid description",
+                                      "Scope 2 Emission Factors (kg CO2-e/kWh)",
+                                      "Scope 2 Emission Factors (kg CO2-e/GJ)",
+                                      "Scope 3 Emission Factors (kg CO2 - e / kWh)",
+                                      "Scope 3 Emission Factors (kg CO2 - e / GJ)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "National",
+                                        0.79,
+                                        219.44,
+                                        0.11,
+                                        30.55
+                                    ]
+                                ]
+                   }
+               ]
+}

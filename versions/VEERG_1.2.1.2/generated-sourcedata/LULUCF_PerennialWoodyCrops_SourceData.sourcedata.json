@@ -1,0 +1,137 @@
+{
+    "generatedFrom":  "LULUCF_PerennialWoodyCrops_SourceData.xlf",
+    "generatedAt":  "2026-11-18T14:15:13Z",
+    "schemaVersion":  1,
+    "tables":  [
+                   {
+                       "name":  "LULUCF_PerennialWoodyCrops_SourceData_Coefficients",
+                       "title":  "Coefficients for woody perennial crops",
+                       "variable":  "BAM_c, m_c, BAR_c",
+                       "description":  "",
+                       "unit":  "t C/ha, yr, t C/ha/yr, trees/ha",
+                       "source":  "VEERG 2026: Table 16.29 (Appendix A4)",
+                       "variation":  "",
+                       "header":  [
+                                      "Crop type",
+                                      "Crop group",
+                                      "BAMc (t C/ha)",
+                                      "mc (yr)",
+                                      "BARc (t C/ha/yr)",
+                                      "Stem density (trees/ha)"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Oranges",
+                                        "Citrus",
+                                        5,
+                                        10,
+                                        0.5,
+                                        417
+                                    ],
+                                    [
+                                        "Macadamias",
+                                        "Nuts",
+                                        12.3,
+                                        15,
+                                        0.82,
+                                        312
+                                    ],
+                                    [
+                                        "Almonds",
+                                        "Nuts",
+                                        9.6,
+                                        8,
+                                        1.2,
+                                        222
+                                    ],
+                                    [
+                                        "Apples",
+                                        "Pomes",
+                                        4.9,
+                                        7,
+                                        0.7,
+                                        1500
+                                    ],
+                                    [
+                                        "Peaches",
+                                        "Stone fruit",
+                                        5.2,
+                                        4,
+                                        1.3,
+                                        740
+                                    ],
+                                    [
+                                        "Grapes",
+                                        "Other fruit",
+                                        1.2,
+                                        4,
+                                        0.3,
+                                        "N/A"
+                                    ],
+                                    [
+                                        "Kiwifruits",
+                                        "Other fruit",
+                                        1.5,
+                                        5,
+                                        0.3,
+                                        "N/A"
+                                    ],
+                                    [
+                                        "Olives",
+                                        "Other fruit",
+                                        6.7,
+                                        10,
+                                        0.67,
+                                        250
+                                    ],
+                                    [
+                                        "Avocados",
+                                        "Other fruit",
+                                        6,
+                                        10,
+                                        0.6,
+                                        210
+                                    ],
+                                    [
+                                        "Mangoes",
+                                        "Other fruit",
+                                        13,
+                                        10,
+                                        1.3,
+                                        185
+                                    ]
+                                ]
+                   },
+                   {
+                       "name":  "LULUCF_PerennialWoodyCrops_SourceData_EquivalentCrops",
+                       "title":  "Equivalent crop types for perennial woody crops without their own coefficients",
+                       "variable":  "c",
+                       "description":  "",
+                       "unit":  "",
+                       "source":  "VEERG 2026: 16.6.1.1 and 16.6.2.2",
+                       "variation":  "",
+                       "header":  [
+                                      "Crop group",
+                                      "Equivalent crop type"
+                                  ],
+                       "rows":  [
+                                    [
+                                        "Citrus",
+                                        "Oranges"
+                                    ],
+                                    [
+                                        "Nuts",
+                                        "Macadamias"
+                                    ],
+                                    [
+                                        "Pomes",
+                                        "Apples"
+                                    ],
+                                    [
+                                        "Stone fruit",
+                                        "Peaches"
+                                    ]
+                                ]
+                   }
+               ]
+}
